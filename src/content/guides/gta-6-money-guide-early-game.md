@@ -69,7 +69,7 @@ GTA6 的现金比前作更有存在感：**早期死亡或被捕会损失随身�
 
 抢来的东西不能直接花，要交给销赃渠道。不同渠道收不同货，且「犯罪档案」（Criminal Profile）的 Heat 会影响处理难度。销赃前先看清哪些门路收哪类货——本站[互动地图](/zh/map)上标注了主要销赃点，可按类别筛选。
 
-相关阅读：[新手开荒 10 件事](/zh/guides/gta-6-getting-started-10-tips) · [Leonida 地图全解](/zh/guides/gta-6-map-guide-leonida-regions) · [互动地图](/zh/map)
+相关阅读：[新手开荒 10 件事](/zh/guides/gta-6-getting-started-10-tips) · [Leonida 地图全解](/zh/guides/gta-6-map-guide-leonida-regions) · [100% 完成度清单](/zh/guides/gta-6-100-percent-checklist) · [收藏卡套装](/zh/guides/gta-6-collectible-cards-guide) · [互动地图](/zh/map)
 
 ---
 
@@ -104,7 +104,7 @@ Cash matters more than in previous games: **early deaths or arrests cost the mon
 
 Loot cannot be spent directly — it has to go through fences. Different channels accept different goods, and your Criminal Profile heat affects how hard it is to launder. Check which fence takes what before you rob; our [interactive map](/en/map) marks the main fencing spots with type filters.
 
-**Related**: [10 things to do first](/en/guides/gta-6-getting-started-10-tips) · [Leonida map explained](/en/guides/gta-6-map-guide-leonida-regions) · [Interactive map](/en/map)
+**Related**: [10 things to do first](/en/guides/gta-6-getting-started-10-tips) · [Leonida map explained](/en/guides/gta-6-map-guide-leonida-regions) · [100% checklist](/en/guides/gta-6-100-percent-checklist) · [Collectible cards](/en/guides/gta-6-collectible-cards-guide) · [Interactive map](/en/map)
 
 ## Source
 

@@ -4,7 +4,7 @@ const path = require("path");
 const matter = require("gray-matter");
 
 const root = path.join(__dirname, "..", "src", "content");
-const dirs = ["news", "characters", "vehicles", "activities"];
+const dirs = ["news", "characters", "vehicles", "activities", "guides"];
 let fail = 0;
 
 for (const dir of dirs) {

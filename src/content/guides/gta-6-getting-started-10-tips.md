@@ -90,7 +90,7 @@ GTA6 表面上还是开放世界、驾驶、枪战和抢劫，但真正的变化
 
 **推荐节奏**：教学 → 双主角/银行/车辆登记解锁 → 集中开图、买车库、收集 → 高收益行动。别一上来就查全收集表，那样最容易 burnout。
 
-相关阅读：[开局赚钱指南](/zh/guides/gta-6-money-guide-early-game) · [Leonida 地图全解](/zh/guides/gta-6-map-guide-leonida-regions) · [互动地图](/zh/map) · [官方 Leonida 地图发布](/zh/news/2026-11-19-official-leonida-map-poster-released)
+相关阅读：[开局赚钱指南](/zh/guides/gta-6-money-guide-early-game) · [Leonida 地图全解](/zh/guides/gta-6-map-guide-leonida-regions) · [100% 完成度清单](/zh/guides/gta-6-100-percent-checklist) · [互动地图](/zh/map) · [官方 Leonida 地图发布](/zh/news/2026-11-19-official-leonida-map-poster-released)
 
 ---
 
@@ -144,7 +144,7 @@ Lower incoming damage or vehicle damage temporarily if needed. Platinum and enjo
 
 **Recommended flow**: tutorial → unlock dual protagonists/banks/registration → open the map, buy garages, collect → high-value jobs. Do not start with a 100% checklist; that is the fastest route to burnout.
 
-**Related**: [Make money early](/en/guides/gta-6-money-guide-early-game) · [Leonida map explained](/en/guides/gta-6-map-guide-leonida-regions) · [Interactive map](/en/map) · [Official Leonida map news](/en/news/2026-11-19-official-leonida-map-poster-released)
+**Related**: [Make money early](/en/guides/gta-6-money-guide-early-game) · [Leonida map explained](/en/guides/gta-6-map-guide-leonida-regions) · [100% checklist](/en/guides/gta-6-100-percent-checklist) · [Interactive map](/en/map) · [Official Leonida map news](/en/news/2026-11-19-official-leonida-map-poster-released)
 
 ## Source
 

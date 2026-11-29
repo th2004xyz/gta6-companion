@@ -1,6 +1,6 @@
 # GTA6 攻略站上线规划（v1.0）
 
-> 日期：2026-11-29 ｜ 状态：待老板拍板 ｜ 适用：SPEC v1.0 第 5 节 P3「发售后 Wiki 化转型」的执行细化
+> 日期：2026-11-29 ｜ 状态：P0/P1/P2 共 14 篇双语攻略全部完成并上线 ✅ ｜ 适用：SPEC v1.0 第 5 节 P3「发售后 Wiki 化转型」的执行细化
 
 ---
 
@@ -87,9 +87,11 @@ src/components/guides/               # 新建
 | 9 | `gta-6-waink-scans-guide` | `GTA 6 WAiNK scans` | 100/108 计入 100% |
 | 10 | `gta-6-collectible-cards-guide` | `GTA 6 collectible cards` | 15/18 套计入 100%；金卡可卖 $500–1000+ |
 
-**P2 — 第 4 周起**
+**P2 — 第 4 周起** ✅ 已完成（2026-11-29）
 
-`gta-6-vehicles-personal-guide`（个人载具与后备箱）、`gta-6-stunt-jumps-guide`（300/397）、`gta-6-mission-list-walkthrough`（91 个任务）、`gta-6-trophies-guide`（白金「A Long Road」）。
+`gta-6-vehicles-personal-guide`（个人载具与后备箱）、`gta-6-stunt-jumps-guide`（300/397）、`gta-6-mission-list-walkthrough`（任务全流程）、`gta-6-trophies-guide`（白金「Vice Got a Price!」，金奖杯「A Long Road」）。
+
+> 说明：白金为「Vice Got a Price!」，100% 完成度对应金奖杯「A Long Road」——与 100% 清单攻略口径一致。
 
 > 数据口径注意：不同站点统计数字不一致（GTABase 6511 点、PlanetGTA6 932 点、18183 1075 点）。**每篇必须写明数据来源与统计日期**，绝不混用口径。
 
@@ -223,3 +225,4 @@ export interface MapMarker {
 | 版本 | 日期 | 变更 |
 |---|---|---|
 | v1.0 | 2026-11-29 | 首版：确立地图先导、"双语+可信度+地图闭环"差异化、P0-P2 选题与数据结构方案 |
+| v1.1 | 2026-11-29 | P0/P1/P2 共 14 篇双语攻略全部写完；补回 P0 的 100% 清单内链；校验脚本纳入 guides；全部内链与目标文件一一核对通过 |

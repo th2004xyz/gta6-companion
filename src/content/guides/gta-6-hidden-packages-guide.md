@@ -69,7 +69,7 @@ faqs:
 
 100% 清单里的收藏大类包含多个套组与计数项，且随游戏更新可能调整。请以游戏内「进度 → 统计 → 100% 完成度」为准；本站会在数值变化时同步更新攻略。
 
-相关阅读：[互动地图使用指南](/zh/guides/gta-6-interactive-map-guide) · [Leonida 地图全解](/zh/guides/gta-6-map-guide-leonida-regions) · [互动地图](/zh/map)
+相关阅读：[互动地图使用指南](/zh/guides/gta-6-interactive-map-guide) · [Leonida 地图全解](/zh/guides/gta-6-map-guide-leonida-regions) · [100% 完成度清单](/zh/guides/gta-6-100-percent-checklist) · [互动地图](/zh/map)
 
 ---
 
@@ -104,7 +104,7 @@ If you reach a spot and find nothing, **keep the pin on and add a note** about w
 
 The collections category of the 100% checklist contains several sets and counters that can shift with updates. Trust the in-game Progress → Stats → 100% Completion menu; we will update our guides when values change.
 
-**Related**: [Interactive map guide](/en/guides/gta-6-interactive-map-guide) · [Leonida map explained](/en/guides/gta-6-map-guide-leonida-regions) · [Interactive map](/en/map)
+**Related**: [Interactive map guide](/en/guides/gta-6-interactive-map-guide) · [Leonida map explained](/en/guides/gta-6-map-guide-leonida-regions) · [100% checklist](/en/guides/gta-6-100-percent-checklist) · [Interactive map](/en/map)
 
 ## Source
 
