@@ -25,6 +25,7 @@ export const collections = [
   "vehicles",
   "activities",
   "news",
+  "guides",
 ] as const;
 export type Collection = (typeof collections)[number];
 
@@ -78,11 +79,29 @@ export interface NewsFrontmatter extends BaseFrontmatter {
   purchaseLinks?: boolean;
 }
 
+// 攻略集合 frontmatter（发售后 Wiki 攻略页）
+export interface GuideFrontmatter extends BaseFrontmatter {
+  date: string;
+  // 攻略栏目：地图 / 新手 / 赚钱 / 收集 / 系统 / 100% 完成度
+  category:
+    | "map"
+    | "beginner"
+    | "money"
+    | "collectibles"
+    | "systems"
+    | "completion";
+  difficulty?: "beginner" | "intermediate" | "advanced";
+  author?: string;
+  tags?: string[];
+  faqs?: { question: LocalizedText; answer: LocalizedText }[];
+}
+
 export type Frontmatter =
   | CharacterFrontmatter
   | VehicleFrontmatter
   | ActivityFrontmatter
-  | NewsFrontmatter;
+  | NewsFrontmatter
+  | GuideFrontmatter;
 
 interface ContentEntry<T extends Frontmatter> {
   slug: string;

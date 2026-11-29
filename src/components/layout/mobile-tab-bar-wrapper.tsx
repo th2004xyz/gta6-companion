@@ -14,7 +14,7 @@ export default async function MobileTabBarWrapper({
     { href: "/", label: t("home"), icon: "home" as const },
     { href: "/map", label: t("map"), icon: "map" as const },
     { href: "/characters", label: t("characters"), icon: "users" as const },
-    { href: "/activities", label: t("activities"), icon: "sparkles" as const },
+    { href: "/guides", label: t("guides"), icon: "book" as const },
     { href: "/news", label: t("news"), icon: "news" as const },
   ];
 

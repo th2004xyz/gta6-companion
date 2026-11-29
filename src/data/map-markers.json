@@ -1,163 +1,4701 @@
 {
   "meta": {
-    "version": "0.1.0",
-    "last_updated": "2026-06-25",
-    "disclaimer": "本地图数据基于公开信息与预告片帧分析，严格三态标注。发售日（2026-11-19）后将快速校正并铺满已确认数据。"
+    "version": "1.0.0",
+    "last_updated": "2026-11-29",
+    "coordinateSystem": "Approximate mapping of Rockstar's official Leonida map onto a South-Florida-style lat/lng frame. Relative positions are reliable; absolute values are not in-game coordinates.",
+    "disclaimer": "本站为非官方粉丝站。点位来自 Rockstar 官方地图与公开考据，按来源分级（official/reported/community）并附来源链接。GTA 与 Grand Theft Auto 为 Rockstar Games 商标。",
+    "counts": {
+      "total": 163,
+      "official": 159,
+      "exact": 148
+    }
   },
   "markers": [
     {
       "id": "vc-downtown",
       "name": "罪恶城 Downtown",
       "name_en": "Vice City Downtown",
-      "coordinates": { "lat": 25.77, "lng": -80.19 },
+      "coordinates": {
+        "lat": 25.7674,
+        "lng": -80.5187
+      },
       "type": "landmark",
       "status": "confirmed",
       "confidence": 0.95,
       "description": "罪恶城核心商业区，GTA6 主要城区之一。",
       "description_en": "Core commercial district of Vice City, one of GTA6's main urban areas.",
       "sources": [
-        { "label": "Trailer 1 (2023-12)", "url": "https://www.rockstargames.com/newswire" },
-        { "label": "Trailer 2 (2025-05)", "url": "https://www.rockstargames.com/newswire" }
-      ]
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "sourceTier": "official",
+      "precision": "exact",
+      "category": "town",
+      "region": "vice-city"
     },
     {
       "id": "vc-beach",
       "name": "罪恶城海滩",
       "name_en": "Vice City Beach",
-      "coordinates": { "lat": 25.79, "lng": -80.13 },
+      "coordinates": {
+        "lat": 25.81,
+        "lng": -80.2529
+      },
       "type": "landmark",
       "status": "confirmed",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "description": "标志性海滩区，预告片中多次出现。",
       "description_en": "Iconic beach area, featured multiple times in trailers.",
       "sources": [
-        { "label": "Trailer 1", "url": "https://www.rockstargames.com/newswire" }
-      ]
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "sourceTier": "official",
+      "precision": "exact",
+      "category": "town",
+      "region": null
     },
     {
       "id": "everglades-grass-river",
       "name": "草河沼泽",
       "name_en": "Grass River",
-      "coordinates": { "lat": 25.85, "lng": -80.9 },
+      "coordinates": {
+        "lat": 25.6462,
+        "lng": -80.9629
+      },
       "type": "landmark",
       "status": "confirmed",
-      "confidence": 0.85,
+      "confidence": 0.95,
       "description": "佛罗里达原型大沼泽地，Jason 与 Lucia 的藏身处之一，沼泽走私任务区域。",
       "description_en": "Florida-inspired great swamp, one of Jason & Lucia's hideouts, smuggling mission area.",
       "sources": [
-        { "label": "Trailer 2", "url": "https://www.rockstargames.com/newswire" }
-      ]
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "sourceTier": "official",
+      "precision": "exact",
+      "category": "region",
+      "region": "grassrivers"
     },
     {
       "id": "mount-kalaga",
       "name": "卡拉加山",
       "name_en": "Mount Kalaga",
-      "coordinates": { "lat": 26.1, "lng": -81.2 },
+      "coordinates": {
+        "lat": 26.0592,
+        "lng": -80.8797
+      },
       "type": "landmark",
       "status": "confirmed",
-      "confidence": 0.85,
+      "confidence": 0.95,
       "description": "越野活动区域，Vapid Dominator Buggy 的设计目标地形。",
       "description_en": "Off-road activity area, target terrain for the Vapid Dominator Buggy.",
       "sources": [
-        { "label": "Rockstar GTA6 产品页", "url": "https://www.rockstargames.com/gta6" }
-      ]
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "sourceTier": "official",
+      "precision": "exact",
+      "category": "region",
+      "region": "mount-kalaga"
     },
     {
       "id": "leonida-keys",
       "name": "莱昂尼达群岛",
       "name_en": "Leonida Keys",
-      "coordinates": { "lat": 24.7, "lng": -80.9 },
+      "coordinates": {
+        "lat": 24.7,
+        "lng": -80.9
+      },
       "type": "landmark",
       "status": "confirmed",
       "confidence": 0.8,
       "description": "佛罗里达群岛原型，潜水与水上活动区域。",
       "description_en": "Florida Keys-inspired archipelago, diving and water activity area.",
       "sources": [
-        { "label": "Trailer 1", "url": "https://www.rockstargames.com/newswire" }
-      ]
+        {
+          "label": "Trailer 1",
+          "url": "https://www.rockstargames.com/newswire"
+        }
+      ],
+      "sourceTier": "reported",
+      "precision": "approx"
     },
     {
       "id": "port-gellhorn",
       "name": "Port Gellhorn",
       "name_en": "Port Gellhorn",
-      "coordinates": { "lat": 26.0, "lng": -80.4 },
+      "coordinates": {
+        "lat": 25.9351,
+        "lng": -81.2199
+      },
       "type": "landmark",
-      "status": "speculated",
-      "confidence": 0.5,
+      "status": "confirmed",
+      "confidence": 0.95,
       "description": "推测的工业港口区域，具体位置与规模待发售日确认。",
       "description_en": "Speculated industrial port area, exact location and scale pending confirmation on release day.",
       "sources": [
-        { "label": "社区帧分析（推测）", "url": "https://www.rockstargames.com/newswire" }
-      ]
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "sourceTier": "official",
+      "precision": "exact",
+      "category": "region",
+      "region": "port-gellhorn"
     },
     {
       "id": "fishing-gambit-bay",
       "name": "Gambit Bay 钓点",
       "name_en": "Gambit Bay Fishing Spot",
-      "coordinates": { "lat": 25.82, "lng": -80.3 },
+      "coordinates": {
+        "lat": 25.82,
+        "lng": -80.3
+      },
       "type": "activity",
       "status": "confirmed",
       "confidence": 0.9,
       "description": "Shitzu Squalo 官方描述中的钓鱼地点。",
       "description_en": "Fishing location mentioned in Shitzu Squalo's official description.",
       "sources": [
-        { "label": "Rockstar GTA6 产品页 - Shitzu Squalo", "url": "https://www.rockstargames.com/gta6" }
-      ]
+        {
+          "label": "Rockstar GTA6 产品页 - Shitzu Squalo",
+          "url": "https://www.rockstargames.com/gta6"
+        }
+      ],
+      "sourceTier": "reported",
+      "precision": "approx"
     },
     {
       "id": "country-club",
       "name": "乡村俱乐部（高尔夫）",
       "name_en": "Country Club (Golf)",
-      "coordinates": { "lat": 25.75, "lng": -80.22 },
+      "coordinates": {
+        "lat": 25.75,
+        "lng": -80.22
+      },
       "type": "activity",
       "status": "confirmed",
       "confidence": 0.75,
       "description": "18 洞高尔夫球场所在地。",
       "description_en": "Location of the 18-hole golf course.",
       "sources": [
-        { "label": "Trailer 帧分析", "url": "https://www.rockstargames.com/newswire" }
-      ]
+        {
+          "label": "Trailer 帧分析",
+          "url": "https://www.rockstargames.com/newswire"
+        }
+      ],
+      "sourceTier": "reported",
+      "precision": "approx"
     },
     {
       "id": "pitt-youngins",
       "name": "Pitt Youngin$ 帮派据点",
       "name_en": "Pitt Youngin$ Gang Compound",
-      "coordinates": { "lat": 25.76, "lng": -80.21 },
+      "coordinates": {
+        "lat": 25.76,
+        "lng": -80.21
+      },
       "type": "activity",
       "status": "confirmed",
       "confidence": 0.8,
       "description": "南赛德 Vice City 的帮派据点，可突袭获取违禁品。",
       "description_en": "Gang compound in South Side Vice City, raidable for contraband.",
       "sources": [
-        { "label": "Rockstar GTA6 产品页 - Pitt Youngin$", "url": "https://www.rockstargames.com/gta6" }
-      ]
+        {
+          "label": "Rockstar GTA6 产品页 - Pitt Youngin$",
+          "url": "https://www.rockstargames.com/gta6"
+        }
+      ],
+      "sourceTier": "official",
+      "precision": "approx",
+      "category": "town"
     },
     {
       "id": "paradise-garage",
       "name": "Paradise Garage（销赃）",
       "name_en": "Paradise Garage (Fence)",
-      "coordinates": { "lat": 25.78, "lng": -80.17 },
+      "coordinates": {
+        "lat": 25.78,
+        "lng": -80.17
+      },
       "type": "activity",
       "status": "confirmed",
       "confidence": 0.85,
       "description": "沃森湾的销赃安全场所，Vapid Dominator Buggy 存放地。",
       "description_en": "Fencing safehouse in Watson Bay, storage for Vapid Dominator Buggy.",
       "sources": [
-        { "label": "Rockstar GTA6 产品页", "url": "https://www.rockstargames.com/gta6" }
-      ]
+        {
+          "label": "Rockstar GTA6 产品页",
+          "url": "https://www.rockstargames.com/gta6"
+        }
+      ],
+      "sourceTier": "reported",
+      "precision": "approx"
     },
     {
       "id": "airport-speculated",
       "name": "国际机场（推测）",
       "name_en": "International Airport (Speculated)",
-      "coordinates": { "lat": 25.7, "lng": -80.27 },
+      "coordinates": {
+        "lat": 25.7336,
+        "lng": -80.7594
+      },
       "type": "landmark",
-      "status": "speculated",
-      "confidence": 0.4,
+      "status": "confirmed",
+      "confidence": 0.95,
       "description": "推测的机场位置，沿用 GTA Vice City 设定，待确认。",
       "description_en": "Speculated airport location, following GTA Vice City convention, pending confirmation.",
       "sources": [
-        { "label": "社区推测", "url": "https://www.rockstargames.com/newswire" }
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "sourceTier": "official",
+      "precision": "exact",
+      "category": "transport",
+      "region": "vice-city"
+    },
+    {
+      "id": "vice-city",
+      "name": "Vice City",
+      "name_en": "Vice City",
+      "coordinates": {
+        "lat": 25.7809,
+        "lng": -80.5742
+      },
+      "type": "landmark",
+      "category": "region",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图标注的 Leonida 区域。",
+      "description_en": "A Leonida region marked on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "ambrosia",
+      "name": "Ambrosia",
+      "name_en": "Ambrosia",
+      "coordinates": {
+        "lat": 25.9356,
+        "lng": -80.7859
+      },
+      "type": "landmark",
+      "category": "region",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "ambrosia",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图标注的 Leonida 区域。",
+      "description_en": "A Leonida region marked on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "bayside",
+      "name": "Bayside",
+      "name_en": "Bayside",
+      "coordinates": {
+        "lat": 25.8267,
+        "lng": -80.4879
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "little-cuba",
+      "name": "Little Cuba",
+      "name_en": "Little Cuba",
+      "coordinates": {
+        "lat": 25.7689,
+        "lng": -80.5899
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "ocean-beach",
+      "name": "Ocean Beach",
+      "name_en": "Ocean Beach",
+      "coordinates": {
+        "lat": 25.7787,
+        "lng": -80.2352
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "southside",
+      "name": "Southside",
+      "name_en": "Southside",
+      "coordinates": {
+        "lat": 25.6585,
+        "lng": -80.6561
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "stockyard",
+      "name": "Stockyard",
+      "name_en": "Stockyard",
+      "coordinates": {
+        "lat": 25.8479,
+        "lng": -80.4797
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "balsero",
+      "name": "Balsero",
+      "name_en": "Balsero",
+      "coordinates": {
+        "lat": 25.8006,
+        "lng": -80.7235
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "belville",
+      "name": "Belville",
+      "name_en": "Belville",
+      "coordinates": {
+        "lat": 25.8986,
+        "lng": -80.5962
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "big-pine",
+      "name": "Big Pine",
+      "name_en": "Big Pine",
+      "coordinates": {
+        "lat": 25.6839,
+        "lng": -81.0637
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "bluegrass",
+      "name": "Bluegrass",
+      "name_en": "Bluegrass",
+      "coordinates": {
+        "lat": 25.6745,
+        "lng": -80.7676
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "bonanza",
+      "name": "Bonanza",
+      "name_en": "Bonanza",
+      "coordinates": {
+        "lat": 26.1392,
+        "lng": -80.9068
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "capri",
+      "name": "Capri",
+      "name_en": "Capri",
+      "coordinates": {
+        "lat": 25.7743,
+        "lng": -81.2502
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "cellerica",
+      "name": "Cellerica",
+      "name_en": "Cellerica",
+      "coordinates": {
+        "lat": 25.8875,
+        "lng": -80.6057
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "crosstown",
+      "name": "Crosstown",
+      "name_en": "Crosstown",
+      "coordinates": {
+        "lat": 25.8033,
+        "lng": -80.525
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "decor-district",
+      "name": "Decor District",
+      "name_en": "Decor District",
+      "coordinates": {
+        "lat": 25.8634,
+        "lng": -80.4746
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "draper-island",
+      "name": "Draper Island",
+      "name_en": "Draper Island",
+      "coordinates": {
+        "lat": 25.9897,
+        "lng": -81.3239
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "east-lummox-county",
+      "name": "East Lummox County",
+      "name_en": "East Lummox County",
+      "coordinates": {
+        "lat": 26.1055,
+        "lng": -80.6321
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "emerald-springs",
+      "name": "Emerald Springs",
+      "name_en": "Emerald Springs",
+      "coordinates": {
+        "lat": 25.8752,
+        "lng": -80.9471
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "flam",
+      "name": "FLAM",
+      "name_en": "FLAM",
+      "coordinates": {
+        "lat": 25.7964,
+        "lng": -80.4891
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "frogswater",
+      "name": "Frogswater",
+      "name_en": "Frogswater",
+      "coordinates": {
+        "lat": 25.9484,
+        "lng": -80.9761
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "gambit-bay",
+      "name": "Gambit Bay",
+      "name_en": "Gambit Bay",
+      "coordinates": {
+        "lat": 25.5288,
+        "lng": -80.7663
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "gellhorn",
+      "name": "Gellhorn",
+      "name_en": "Gellhorn",
+      "coordinates": {
+        "lat": 25.8501,
+        "lng": -81.1368
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "grayson",
+      "name": "Grayson",
+      "name_en": "Grayson",
+      "coordinates": {
+        "lat": 26.0668,
+        "lng": -81.0876
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "hamlet",
+      "name": "Hamlet",
+      "name_en": "Hamlet",
+      "coordinates": {
+        "lat": 25.6246,
+        "lng": -80.7726
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "kelly-county",
+      "name": "Kelly County",
+      "name_en": "Kelly County",
+      "coordinates": {
+        "lat": 25.8998,
+        "lng": -81.0108
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "key-lento",
+      "name": "Key Lento",
+      "name_en": "Key Lento",
+      "coordinates": {
+        "lat": 25.4854,
+        "lng": -80.7537
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "la-perle",
+      "name": "La Perle",
+      "name_en": "La Perle",
+      "coordinates": {
+        "lat": 25.8339,
+        "lng": -80.5572
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "lake-leonida",
+      "name": "Lake Leonida",
+      "name_en": "Lake Leonida",
+      "coordinates": {
+        "lat": 25.9767,
+        "lng": -80.6907
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "leonard-county",
+      "name": "Leonard County",
+      "name_en": "Leonard County",
+      "coordinates": {
+        "lat": 25.9331,
+        "lng": -80.5364
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "lummox-county",
+      "name": "Lummox County",
+      "name_en": "Lummox County",
+      "coordinates": {
+        "lat": 26.0833,
+        "lng": -80.8797
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "mariana-county",
+      "name": "Mariana County",
+      "name_en": "Mariana County",
+      "coordinates": {
+        "lat": 25.5834,
+        "lng": -81.0309
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "millport",
+      "name": "Millport",
+      "name_en": "Millport",
+      "coordinates": {
+        "lat": 26.0557,
+        "lng": -80.5943
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "moreau",
+      "name": "Moreau",
+      "name_en": "Moreau",
+      "coordinates": {
+        "lat": 26.1165,
+        "lng": -80.847
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "north-kelly-county",
+      "name": "North Kelly County",
+      "name_en": "North Kelly County",
+      "coordinates": {
+        "lat": 26.0082,
+        "lng": -80.881
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "north-leonard-county",
+      "name": "North Leonard County",
+      "name_en": "North Leonard County",
+      "coordinates": {
+        "lat": 26.0348,
+        "lng": -80.6876
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "peacock-bay",
+      "name": "Peacock Bay",
+      "name_en": "Peacock Bay",
+      "coordinates": {
+        "lat": 25.6681,
+        "lng": -80.5836
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "peacock-estates",
+      "name": "Peacock Estates",
+      "name_en": "Peacock Estates",
+      "coordinates": {
+        "lat": 25.6487,
+        "lng": -80.5918
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "pelican-valley",
+      "name": "Pelican Valley",
+      "name_en": "Pelican Valley",
+      "coordinates": {
+        "lat": 25.5805,
+        "lng": -80.8369
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "rockridge",
+      "name": "Rockridge",
+      "name_en": "Rockridge",
+      "coordinates": {
+        "lat": 25.8021,
+        "lng": -80.6044
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "sabal-palms",
+      "name": "Sabal Palms",
+      "name_en": "Sabal Palms",
+      "coordinates": {
+        "lat": 25.9681,
+        "lng": -80.5143
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "salton",
+      "name": "Salton",
+      "name_en": "Salton",
+      "coordinates": {
+        "lat": 25.762,
+        "lng": -80.6605
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "south-kelly-county",
+      "name": "South Kelly County",
+      "name_en": "South Kelly County",
+      "coordinates": {
+        "lat": 25.7952,
+        "lng": -81.0624
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "south-leonard-county",
+      "name": "South Leonard County",
+      "name_en": "South Leonard County",
+      "coordinates": {
+        "lat": 25.8634,
+        "lng": -80.6857
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "south-vice-dale",
+      "name": "South Vice-Dale",
+      "name_en": "South Vice-Dale",
+      "coordinates": {
+        "lat": 25.6319,
+        "lng": -80.6668
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "south-west-lummox-county",
+      "name": "South West Lummox County",
+      "name_en": "South West Lummox County",
+      "coordinates": {
+        "lat": 26.0464,
+        "lng": -81.075
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "southwind",
+      "name": "Southwind",
+      "name_en": "Southwind",
+      "coordinates": {
+        "lat": 25.4647,
+        "lng": -81.1802
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "tequesta",
+      "name": "Tequesta",
+      "name_en": "Tequesta",
+      "coordinates": {
+        "lat": 25.71,
+        "lng": -80.5679
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "tequesta-retreat",
+      "name": "Tequesta Retreat",
+      "name_en": "Tequesta Retreat",
+      "coordinates": {
+        "lat": 25.7132,
+        "lng": -80.4715
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "vice-dale-county",
+      "name": "Vice-Dale County",
+      "name_en": "Vice-Dale County",
+      "coordinates": {
+        "lat": 25.7312,
+        "lng": -80.4841
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "vinewood-beach",
+      "name": "Vinewood Beach",
+      "name_en": "Vinewood Beach",
+      "coordinates": {
+        "lat": 25.9565,
+        "lng": -80.3625
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "waning-sands",
+      "name": "Waning Sands",
+      "name_en": "Waning Sands",
+      "coordinates": {
+        "lat": 25.9676,
+        "lng": -80.4513
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "washington-beach",
+      "name": "Washington Beach",
+      "name_en": "Washington Beach",
+      "coordinates": {
+        "lat": 25.8526,
+        "lng": -80.2296
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "watson-bay",
+      "name": "Watson Bay",
+      "name_en": "Watson Bay",
+      "coordinates": {
+        "lat": 25.6076,
+        "lng": -80.9963
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "west-vice-dale-county",
+      "name": "West Vice-Dale County",
+      "name_en": "West Vice-Dale County",
+      "coordinates": {
+        "lat": 25.7664,
+        "lng": -80.9541
+      },
+      "type": "landmark",
+      "category": "town",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的城镇或街区。",
+      "description_en": "A town or district placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "sahara-arena",
+      "name": "Sahara Arena",
+      "name_en": "Sahara Arena",
+      "coordinates": {
+        "lat": 25.7853,
+        "lng": -80.4841
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "tisha-wocka-flea-market",
+      "name": "Tisha-Wocka flea market",
+      "name_en": "Tisha-Wocka flea market",
+      "coordinates": {
+        "lat": 25.7996,
+        "lng": -80.7833
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "allied-crystal-sugar-refinery",
+      "name": "Allied Crystal sugar refinery",
+      "name_en": "Allied Crystal sugar refinery",
+      "coordinates": {
+        "lat": 25.9203,
+        "lng": -80.7884
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "ambrosia",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "breakwater-quarry",
+      "name": "Breakwater Quarry",
+      "name_en": "Breakwater Quarry",
+      "coordinates": {
+        "lat": 25.7213,
+        "lng": -80.9931
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "chateau-cellerica",
+      "name": "Chateau Cellerica",
+      "name_en": "Chateau Cellerica",
+      "coordinates": {
+        "lat": 25.9114,
+        "lng": -80.6435
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "fleeca-field",
+      "name": "Fleeca Field",
+      "name_en": "Fleeca Field",
+      "coordinates": {
+        "lat": 25.8124,
+        "lng": -80.6359
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "hamlet-correctional-institution",
+      "name": "Hamlet Correctional Institution",
+      "name_en": "Hamlet Correctional Institution",
+      "coordinates": {
+        "lat": 25.6371,
+        "lng": -80.7852
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "leonida-state-prison",
+      "name": "Leonida State Prison",
+      "name_en": "Leonida State Prison",
+      "coordinates": {
+        "lat": 25.8376,
+        "lng": -81.0423
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "macalister-gold-mine",
+      "name": "MacAlister Gold Mine",
+      "name_en": "MacAlister Gold Mine",
+      "coordinates": {
+        "lat": 26.1133,
+        "lng": -80.927
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "sahara-network-data-center",
+      "name": "Sahara Network Data Center",
+      "name_en": "Sahara Network Data Center",
+      "coordinates": {
+        "lat": 25.6861,
+        "lng": -80.9459
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "t-h-power-station",
+      "name": "T.H. Power Station",
+      "name_en": "T.H. Power Station",
+      "coordinates": {
+        "lat": 25.6002,
+        "lng": -80.6454
+      },
+      "type": "landmark",
+      "category": "landmark",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的地标建筑。",
+      "description_en": "A landmark placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "abismo-key",
+      "name": "Abismo Key",
+      "name_en": "Abismo Key",
+      "coordinates": {
+        "lat": 25.4288,
+        "lng": -80.9635
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "belpoint",
+      "name": "Belpoint",
+      "name_en": "Belpoint",
+      "coordinates": {
+        "lat": 25.7538,
+        "lng": -81.4499
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "bobcat-bight",
+      "name": "Bobcat Bight",
+      "name_en": "Bobcat Bight",
+      "coordinates": {
+        "lat": 25.7127,
+        "lng": -81.2691
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "bobcat-key",
+      "name": "Bobcat Key",
+      "name_en": "Bobcat Key",
+      "coordinates": {
+        "lat": 25.6659,
+        "lng": -81.184
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "borrachero-sound",
+      "name": "Borrachero Sound",
+      "name_en": "Borrachero Sound",
+      "coordinates": {
+        "lat": 25.8851,
+        "lng": -81.3585
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "buckskin-swamp",
+      "name": "Buckskin Swamp",
+      "name_en": "Buckskin Swamp",
+      "coordinates": {
+        "lat": 25.8252,
+        "lng": -80.9112
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "burial-creek",
+      "name": "Burial Creek",
+      "name_en": "Burial Creek",
+      "coordinates": {
+        "lat": 25.8267,
+        "lng": -81.1254
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "capri-sound",
+      "name": "Capri Sound",
+      "name_en": "Capri Sound",
+      "coordinates": {
+        "lat": 25.794,
+        "lng": -81.3762
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "casanova-island",
+      "name": "Casanova Island",
+      "name_en": "Casanova Island",
+      "coordinates": {
+        "lat": 25.8252,
+        "lng": -80.3556
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "catalan-bay",
+      "name": "Catalan Bay",
+      "name_en": "Catalan Bay",
+      "coordinates": {
+        "lat": 25.7263,
+        "lng": -80.2982
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "catalan-island",
+      "name": "Catalan Island",
+      "name_en": "Catalan Island",
+      "coordinates": {
+        "lat": 25.8174,
+        "lng": -80.4375
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "catalan-key",
+      "name": "Catalan Key",
+      "name_en": "Catalan Key",
+      "coordinates": {
+        "lat": 25.6654,
+        "lng": -80.4702
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "corsair-key",
+      "name": "Corsair Key",
+      "name_en": "Corsair Key",
+      "coordinates": {
+        "lat": 25.5748,
+        "lng": -80.5647
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "cottonmouth-lake",
+      "name": "Cottonmouth Lake",
+      "name_en": "Cottonmouth Lake",
+      "coordinates": {
+        "lat": 25.5477,
+        "lng": -80.8589
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "courtland-park",
+      "name": "Courtland Park",
+      "name_en": "Courtland Park",
+      "coordinates": {
+        "lat": 25.679,
+        "lng": -80.4954
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "crude-islands",
+      "name": "Crude Islands",
+      "name_en": "Crude Islands",
+      "coordinates": {
+        "lat": 25.8597,
+        "lng": -81.4266
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "dalton-island",
+      "name": "Dalton Island",
+      "name_en": "Dalton Island",
+      "coordinates": {
+        "lat": 25.7105,
+        "lng": -80.2296
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "draper-bay",
+      "name": "Draper Bay",
+      "name_en": "Draper Bay",
+      "coordinates": {
+        "lat": 25.9474,
+        "lng": -81.3144
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "featherstone-islands",
+      "name": "Featherstone Islands",
+      "name_en": "Featherstone Islands",
+      "coordinates": {
+        "lat": 26.1247,
+        "lng": -81.0864
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "frampton-islands",
+      "name": "Frampton Islands",
+      "name_en": "Frampton Islands",
+      "coordinates": {
+        "lat": 26.1345,
+        "lng": -80.6214
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "gloriana-key",
+      "name": "Gloriana Key",
+      "name_en": "Gloriana Key",
+      "coordinates": {
+        "lat": 25.6814,
+        "lng": -80.3493
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "goose-key",
+      "name": "Goose Key",
+      "name_en": "Goose Key",
+      "coordinates": {
+        "lat": 25.4721,
+        "lng": -81.2672
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "gullet-marsh",
+      "name": "Gullet Marsh",
+      "name_en": "Gullet Marsh",
+      "coordinates": {
+        "lat": 25.5987,
+        "lng": -80.8967
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "hyde-island",
+      "name": "Hyde Island",
+      "name_en": "Hyde Island",
+      "coordinates": {
+        "lat": 26.1641,
+        "lng": -80.743
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "lake-tallaloko",
+      "name": "Lake Tallaloko",
+      "name_en": "Lake Tallaloko",
+      "coordinates": {
+        "lat": 26.0796,
+        "lng": -80.6466
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "leonida-bay",
+      "name": "Leonida Bay",
+      "name_en": "Leonida Bay",
+      "coordinates": {
+        "lat": 25.5539,
+        "lng": -81.0939
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "little-hardin-island",
+      "name": "Little Hardin Island",
+      "name_en": "Little Hardin Island",
+      "coordinates": {
+        "lat": 26.0382,
+        "lng": -80.3896
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "manifest-canyon",
+      "name": "Manifest Canyon",
+      "name_en": "Manifest Canyon",
+      "coordinates": {
+        "lat": 25.9942,
+        "lng": -81.0706
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "maroon-key",
+      "name": "Maroon Key",
+      "name_en": "Maroon Key",
+      "coordinates": {
+        "lat": 25.4591,
+        "lng": -80.9635
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "millport-basin",
+      "name": "Millport Basin",
+      "name_en": "Millport Basin",
+      "coordinates": {
+        "lat": 26.0587,
+        "lng": -80.4494
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "moreau-river",
+      "name": "Moreau River",
+      "name_en": "Moreau River",
+      "coordinates": {
+        "lat": 26.1355,
+        "lng": -80.7663
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "nehrling-river",
+      "name": "Nehrling River",
+      "name_en": "Nehrling River",
+      "coordinates": {
+        "lat": 25.7489,
+        "lng": -81.0864
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "okchiloha-bay",
+      "name": "Okchiloha Bay",
+      "name_en": "Okchiloha Bay",
+      "coordinates": {
+        "lat": 26.151,
+        "lng": -80.9868
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "oldby-island",
+      "name": "Oldby Island",
+      "name_en": "Oldby Island",
+      "coordinates": {
+        "lat": 25.8403,
+        "lng": -80.2806
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "partridge-bay",
+      "name": "Partridge Bay",
+      "name_en": "Partridge Bay",
+      "coordinates": {
+        "lat": 26.1628,
+        "lng": -80.6435
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "pelican-river",
+      "name": "Pelican River",
+      "name_en": "Pelican River",
+      "coordinates": {
+        "lat": 25.6142,
+        "lng": -80.932
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "penmarch-isle",
+      "name": "Penmarch Isle",
+      "name_en": "Penmarch Isle",
+      "coordinates": {
+        "lat": 25.8548,
+        "lng": -80.3467
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "peregrine-bay",
+      "name": "Peregrine Bay",
+      "name_en": "Peregrine Bay",
+      "coordinates": {
+        "lat": 25.5768,
+        "lng": -80.6233
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "permit-keys",
+      "name": "Permit Keys",
+      "name_en": "Permit Keys",
+      "coordinates": {
+        "lat": 25.4746,
+        "lng": -81.1147
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "rialto-islands",
+      "name": "Rialto Islands",
+      "name_en": "Rialto Islands",
+      "coordinates": {
+        "lat": 25.8314,
+        "lng": -80.4041
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "richard-barebone-state-park",
+      "name": "Richard Barebone State Park",
+      "name_en": "Richard Barebone State Park",
+      "coordinates": {
+        "lat": 26.0222,
+        "lng": -80.4942
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "riquezas-keys",
+      "name": "Riquezas Keys",
+      "name_en": "Riquezas Keys",
+      "coordinates": {
+        "lat": 25.4879,
+        "lng": -81.3743
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "saint-attaway-islands",
+      "name": "Saint Attaway Islands",
+      "name_en": "Saint Attaway Islands",
+      "coordinates": {
+        "lat": 26.1485,
+        "lng": -80.8249
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "salton-memorial-island",
+      "name": "Salton Memorial Island",
+      "name_en": "Salton Memorial Island",
+      "coordinates": {
+        "lat": 25.8026,
+        "lng": -80.3751
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "san-malo-bay",
+      "name": "San Malo Bay",
+      "name_en": "San Malo Bay",
+      "coordinates": {
+        "lat": 26.0705,
+        "lng": -81.1727
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "sandbars",
+      "name": "Sandbars",
+      "name_en": "Sandbars",
+      "coordinates": {
+        "lat": 25.89,
+        "lng": -81.5078
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "shoeless-keys",
+      "name": "Shoeless Keys",
+      "name_en": "Shoeless Keys",
+      "coordinates": {
+        "lat": 25.5559,
+        "lng": -80.6895
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "starfish-island",
+      "name": "Starfish Island",
+      "name_en": "Starfish Island",
+      "coordinates": {
+        "lat": 25.7868,
+        "lng": -80.3738
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "three-toe-lake",
+      "name": "Three Toe Lake",
+      "name_en": "Three Toe Lake",
+      "coordinates": {
+        "lat": 25.7472,
+        "lng": -80.9125
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "tola-bay",
+      "name": "Tola Bay",
+      "name_en": "Tola Bay",
+      "coordinates": {
+        "lat": 25.6807,
+        "lng": -81.1525
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "tortoise-lake",
+      "name": "Tortoise Lake",
+      "name_en": "Tortoise Lake",
+      "coordinates": {
+        "lat": 25.7812,
+        "lng": -81.2073
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "vespucci-island",
+      "name": "Vespucci Island",
+      "name_en": "Vespucci Island",
+      "coordinates": {
+        "lat": 25.8129,
+        "lng": -80.3883
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "washington-island",
+      "name": "Washington Island",
+      "name_en": "Washington Island",
+      "coordinates": {
+        "lat": 25.8634,
+        "lng": -80.2919
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "waxman-island",
+      "name": "Waxman Island",
+      "name_en": "Waxman Island",
+      "coordinates": {
+        "lat": 25.7691,
+        "lng": -80.3959
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "wetman-bay",
+      "name": "Wetman Bay",
+      "name_en": "Wetman Bay",
+      "coordinates": {
+        "lat": 25.5613,
+        "lng": -80.9585
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "wild-hog-point",
+      "name": "Wild Hog Point",
+      "name_en": "Wild Hog Point",
+      "coordinates": {
+        "lat": 25.9048,
+        "lng": -81.3289
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "zephyr-islands",
+      "name": "Zephyr Islands",
+      "name_en": "Zephyr Islands",
+      "coordinates": {
+        "lat": 26.0321,
+        "lng": -81.3176
+      },
+      "type": "poi",
+      "category": "nature",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的自然地点（岛屿、水域或地貌）。",
+      "description_en": "A natural feature (island, water or terrain) placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "ambrosia-raceway-park",
+      "name": "Ambrosia Raceway Park",
+      "name_en": "Ambrosia Raceway Park",
+      "coordinates": {
+        "lat": 25.9853,
+        "lng": -80.8048
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "ambrosia-rodeo-association",
+      "name": "Ambrosia Rodeo Association",
+      "name_en": "Ambrosia Rodeo Association",
+      "coordinates": {
+        "lat": 25.9607,
+        "lng": -80.8243
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "boone-speedway",
+      "name": "Boone Speedway",
+      "name_en": "Boone Speedway",
+      "coordinates": {
+        "lat": 25.613,
+        "lng": -80.7896
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "gellhorn-raceway",
+      "name": "Gellhorn Raceway",
+      "name_en": "Gellhorn Raceway",
+      "coordinates": {
+        "lat": 25.8612,
+        "lng": -81.2281
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "leaf-links",
+      "name": "Leaf Links",
+      "name_en": "Leaf Links",
+      "coordinates": {
+        "lat": 25.8777,
+        "lng": -80.3889
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "mount-hailes-country-club",
+      "name": "Mount Hailes Country Club",
+      "name_en": "Mount Hailes Country Club",
+      "coordinates": {
+        "lat": 26.0151,
+        "lng": -80.5899
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "paradise-rv-park",
+      "name": "Paradise RV Park",
+      "name_en": "Paradise RV Park",
+      "coordinates": {
+        "lat": 25.6307,
+        "lng": -80.927
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "tallaloko-lakeside-resort",
+      "name": "Tallaloko Lakeside Resort",
+      "name_en": "Tallaloko Lakeside Resort",
+      "coordinates": {
+        "lat": 26.0993,
+        "lng": -80.6895
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "thrillbilly-mud-club",
+      "name": "Thrillbilly Mud Club",
+      "name_en": "Thrillbilly Mud Club",
+      "coordinates": {
+        "lat": 25.9762,
+        "lng": -80.91
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "vice-city-oceanarium",
+      "name": "Vice City Oceanarium",
+      "name_en": "Vice City Oceanarium",
+      "coordinates": {
+        "lat": 25.6925,
+        "lng": -80.4513
+      },
+      "type": "activity",
+      "category": "activity",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的活动场所。",
+      "description_en": "An activity venue placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "evergreen-mall-of-waning-sands",
+      "name": "Evergreen Mall of Waning Sands",
+      "name_en": "Evergreen Mall of Waning Sands",
+      "coordinates": {
+        "lat": 25.9466,
+        "lng": -80.4879
+      },
+      "type": "shop",
+      "category": "shop",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的商业场所。",
+      "description_en": "A business placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "father-scrumpy-s-red-apple-orchard",
+      "name": "Father Scrumpy's Red Apple Orchard",
+      "name_en": "Father Scrumpy's Red Apple Orchard",
+      "coordinates": {
+        "lat": 25.9983,
+        "lng": -81.1399
+      },
+      "type": "shop",
+      "category": "shop",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的商业场所。",
+      "description_en": "A business placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "howe-dairy",
+      "name": "Howe Dairy",
+      "name_en": "Howe Dairy",
+      "coordinates": {
+        "lat": 25.9168,
+        "lng": -80.9881
+      },
+      "type": "shop",
+      "category": "shop",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的商业场所。",
+      "description_en": "A business placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "tucker-s-citrus-farms",
+      "name": "Tucker's Citrus Farms",
+      "name_en": "Tucker's Citrus Farms",
+      "coordinates": {
+        "lat": 25.9114,
+        "lng": -80.9175
+      },
+      "type": "shop",
+      "category": "shop",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的商业场所。",
+      "description_en": "A business placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "interstate-404",
+      "name": "Interstate 404",
+      "name_en": "Interstate 404",
+      "coordinates": {
+        "lat": 25.7809,
+        "lng": -80.8766
+      },
+      "type": "vehicle",
+      "category": "transport",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的交通设施。",
+      "description_en": "A transport facility placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "vc-port",
+      "name": "VC Port",
+      "name_en": "VC Port",
+      "coordinates": {
+        "lat": 25.7469,
+        "lng": -80.3348
+      },
+      "type": "vehicle",
+      "category": "transport",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": "vice-city",
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的交通设施。",
+      "description_en": "A transport facility placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "henry-j-edwards-airport",
+      "name": "Henry J Edwards Airport",
+      "name_en": "Henry J Edwards Airport",
+      "coordinates": {
+        "lat": 25.6511,
+        "lng": -81.116
+      },
+      "type": "vehicle",
+      "category": "transport",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的交通设施。",
+      "description_en": "A transport facility placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "mile-zero-air-station",
+      "name": "Mile Zero Air Station",
+      "name_en": "Mile Zero Air Station",
+      "coordinates": {
+        "lat": 25.45,
+        "lng": -81.2703
+      },
+      "type": "vehicle",
+      "category": "transport",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的交通设施。",
+      "description_en": "A transport facility placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "wild-hog-airfield",
+      "name": "Wild Hog Airfield",
+      "name_en": "Wild Hog Airfield",
+      "coordinates": {
+        "lat": 25.9171,
+        "lng": -81.2892
+      },
+      "type": "vehicle",
+      "category": "transport",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "exact",
+      "confidence": 0.95,
+      "region": null,
+      "isCollectible": false,
+      "description": "Rockstar 官方地图精确标注的交通设施。",
+      "description_en": "A transport facility placed exactly on Rockstar's official map.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "7th-avenue-garage",
+      "name": "7th Avenue Garage",
+      "name_en": "7th Avenue Garage",
+      "coordinates": {
+        "lat": 25.725,
+        "lng": -80.7373
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "atlantic-court-garage",
+      "name": "Atlantic Court Garage",
+      "name_en": "Atlantic Court Garage",
+      "coordinates": {
+        "lat": 25.7873,
+        "lng": -80.2409
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "bayside-apartment",
+      "name": "Bayside apartment",
+      "name_en": "Bayside apartment",
+      "coordinates": {
+        "lat": 25.8267,
+        "lng": -80.537
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "247-bayside",
+      "name": "247 (Bayside)",
+      "name_en": "247 (Bayside)",
+      "coordinates": {
+        "lat": 25.8331,
+        "lng": -80.4879
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "247-downtown",
+      "name": "247 (Downtown)",
+      "name_en": "247 (Downtown)",
+      "coordinates": {
+        "lat": 25.7634,
+        "lng": -80.5364
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "aqua-stadium",
+      "name": "Aqua Stadium",
+      "name_en": "Aqua Stadium",
+      "coordinates": {
+        "lat": 25.6903,
+        "lng": -80.3493
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "big-entrance",
+      "name": "Big Entrance",
+      "name_en": "Big Entrance",
+      "coordinates": {
+        "lat": 25.7019,
+        "lng": -80.2239
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "1010-mural-1",
+      "name": "1010 Mural #1",
+      "name_en": "1010 Mural #1",
+      "coordinates": {
+        "lat": 25.7969,
+        "lng": -80.5962
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "base-jump-10",
+      "name": "Base Jump #10",
+      "name_en": "Base Jump #10",
+      "coordinates": {
+        "lat": 25.7169,
+        "lng": -80.4816
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "meditation-1",
+      "name": "Meditation #1",
+      "name_en": "Meditation #1",
+      "coordinates": {
+        "lat": 25.5017,
+        "lng": -80.7487
+      },
+      "type": "poi",
+      "category": "approx",
+      "status": "confirmed",
+      "sourceTier": "official",
+      "precision": "approx",
+      "confidence": 0.7,
+      "region": null,
+      "isCollectible": false,
+      "description": "官方来源的地点，具体位置为近似标注，等待进一步核实。",
+      "description_en": "Officially sourced location with an approximate position, pending verification.",
+      "sources": [
+        {
+          "label": "Planet GTA6 · 官方地图精确标注点",
+          "url": "https://www.planetgta6.com/en/map/"
+        },
+        {
+          "label": "Rockstar Games · Leonida 官方地图",
+          "url": "https://www.rockstargames.com/VI"
+        }
       ]
     }
   ]

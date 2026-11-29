@@ -11,6 +11,7 @@
     "vehicles": "Vehicles",
     "activities": "Activities",
     "news": "News",
+    "guides": "Guides",
     "subscribe": "Subscribe",
     "language": "Language"
   },
@@ -110,13 +111,33 @@
       "title": "News",
       "subtitle": "Daily digest of Rockstar official info and community findings"
     },
+    "guides": {
+      "title": "Guides",
+      "subtitle": "Post-launch wiki: maps, beginners, money and 100% completion",
+      "all": "All",
+      "categories": {
+        "map": "Map Guides",
+        "beginner": "Beginner",
+        "money": "Money",
+        "collectibles": "Collectibles",
+        "systems": "Systems",
+        "completion": "100% Completion"
+      },
+      "difficulty": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced"
+      },
+      "mapLink": "View on map",
+      "empty": "Guides in this category are coming soon"
+    },
     "map": {
       "title": "Interactive Map",
       "subtitle": "Leonida preview map (three-state labeling)",
       "legend": "Legend",
       "layerFilter": "Layer filter",
       "noMarkers": "No markers",
-      "comingSoon": "Full interactive map launches on release day, Nov 19"
+      "comingSoon": "Map data is being updated · every marker carries a source and credibility label"
     },
     "subscribe": {
       "title": "Subscribe for Launch Alert",

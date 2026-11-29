@@ -12,6 +12,24 @@ export type MarkerType =
   | "vehicle"
   | "poi";
 
+// 发售后扩展：更细的地点分类（用于地图筛选）
+export type MarkerCategory =
+  | "region"
+  | "town"
+  | "landmark"
+  | "nature"
+  | "activity"
+  | "shop"
+  | "transport"
+  | "approx"
+  | "poi";
+
+// 来源分级：官方 / 媒体报道 / 社区补充
+export type SourceTier = "official" | "reported" | "community";
+
+// 坐标精度：官方精确标注 / 近似定位
+export type MarkerPrecision = "exact" | "approx";
+
 export interface MapMarker {
   id: string;
   name: string;
@@ -26,7 +44,41 @@ export interface MapMarker {
   description: string;
   description_en: string;
   sources: { label: string; url: string }[];
+  // 以下为发售后新增字段，旧数据缺失时按可选处理
+  category?: MarkerCategory;
+  sourceTier?: SourceTier;
+  region?: string | null;
+  precision?: MarkerPrecision;
+  isCollectible?: boolean;
 }
+
+// 新分类的图标与双语标签
+export const CATEGORY_ICONS: Record<MarkerCategory, string> = {
+  region: "🗺️",
+  town: "🏙️",
+  landmark: "📍",
+  nature: "🌴",
+  activity: "🎯",
+  shop: "🏪",
+  transport: "🚆",
+  approx: "❓",
+  poi: "⭐",
+};
+
+export const CATEGORY_LABELS: Record<
+  MarkerCategory,
+  { zh: string; en: string }
+> = {
+  region: { zh: "区域", en: "Regions" },
+  town: { zh: "城镇街区", en: "Towns" },
+  landmark: { zh: "地标", en: "Landmarks" },
+  nature: { zh: "自然水域", en: "Nature" },
+  activity: { zh: "活动", en: "Activities" },
+  shop: { zh: "商店", en: "Shops" },
+  transport: { zh: "交通", en: "Transport" },
+  approx: { zh: "补充点位", en: "More places" },
+  poi: { zh: "兴趣点", en: "POI" },
+};
 
 // 地图初始视图配置（以罪恶城为中心）
 export const MAP_INITIAL_VIEW = {

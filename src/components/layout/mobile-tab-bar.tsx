@@ -54,7 +54,7 @@ export default function MobileTabBar({
   );
 }
 
-type IconName = "home" | "map" | "users" | "sparkles" | "news";
+type IconName = "home" | "map" | "users" | "sparkles" | "news" | "book";
 
 function TabIcon({ name, active }: { name: IconName; active: boolean }) {
   const paths: Record<IconName, React.ReactNode> = {
@@ -63,6 +63,7 @@ function TabIcon({ name, active }: { name: IconName; active: boolean }) {
     users: <path d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-2a4 4 0 10-4-4 4 4 0 004 4z" />,
     sparkles: <path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />,
     news: <path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 0a2 2 0 012 2v9a2 2 0 01-2 2M9 9h4m-4 4h4m-4 4h4m6-8h.01M5 9h.01M5 13h.01M5 17h.01" />,
+    book: <path d="M12 7v14M3 18a1 1 0 01-1-1V4a1 1 0 011-1h5a4 4 0 014 4 4 4 0 014-4h5a1 1 0 011 1v13a1 1 0 01-1 1h-5a4 4 0 00-4 4 4 4 0 00-4-4H3z" />,
   };
   return (
     <svg

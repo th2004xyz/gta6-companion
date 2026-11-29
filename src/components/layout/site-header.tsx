@@ -17,6 +17,7 @@ export default async function SiteHeader({
     { href: `/${locale}/characters`, label: t("characters") },
     { href: `/${locale}/vehicles`, label: t("vehicles") },
     { href: `/${locale}/activities`, label: t("activities") },
+    { href: `/${locale}/guides`, label: t("guides") },
     { href: `/${locale}/news`, label: t("news") },
   ];
 

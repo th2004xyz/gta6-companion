@@ -11,6 +11,7 @@
     "vehicles": "载具",
     "activities": "活动",
     "news": "新闻",
+    "guides": "攻略",
     "subscribe": "订阅",
     "language": "语言"
   },
@@ -110,13 +111,33 @@
       "title": "新闻",
       "subtitle": "每日编译 Rockstar 官方信息与社区发现"
     },
+    "guides": {
+      "title": "攻略",
+      "subtitle": "发售后 Wiki：地图、新手、赚钱与 100% 完成度",
+      "all": "全部",
+      "categories": {
+        "map": "地图攻略",
+        "beginner": "新手入门",
+        "money": "赚钱指南",
+        "collectibles": "收集品",
+        "systems": "系统机制",
+        "completion": "100% 完成度"
+      },
+      "difficulty": {
+        "beginner": "入门",
+        "intermediate": "进阶",
+        "advanced": "高阶"
+      },
+      "mapLink": "在地图上查看",
+      "empty": "该分类攻略正在写作中"
+    },
     "map": {
       "title": "互动地图",
       "subtitle": "莱昂尼达州预览地图（三态标注）",
       "legend": "图例",
       "layerFilter": "图层过滤",
       "noMarkers": "暂无标记点",
-      "comingSoon": "完整互动地图将于 11 月 19 日发售日上线"
+      "comingSoon": "地图数据持续更新中 · 全部点位均标注来源与可信度"
     },
     "subscribe": {
       "title": "订阅发售提醒",
