@@ -11,7 +11,8 @@ import {
   TYPE_ICONS,
   CATEGORY_ICONS,
   CATEGORY_LABELS,
-  GAME_MAP,
+  STREET_MAP,
+  markerToStreetLatLng,
 } from "@/lib/map";
 
 interface MapViewProps {
@@ -71,17 +72,26 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
 
-    // 底图：Rockstar 官方 Leonida 游戏地图高清瓦片（本地托管，零 API key 依赖）
-    // 采用 CRS.Simple 平面坐标系，原生 zoom 4 对应 2619x3655 的游戏内地图。
-    // 图源 Rockstar 官方媒体库，瓦片索引来自 Planet GTA6 互动地图。
-    const { width, height, nativeZoom } = GAME_MAP;
+    // 街道级底图：gtadb.org / GTA VI Mapping Community 绘制的 Leonida 街道地图
+    // （CC BY 4.0，本地托管瓦片，零 API key 依赖）。采用 CRS.Simple + 仿射变换，
+    // 与 leonida.gtadb.org 原生坐标系一致，可放大到 z6 查看每条街道。
+    const {
+      transformA, transformB, transformC, transformD,
+      tileSize, maxNativeZoom, maxZoom, ranges,
+    } = STREET_MAP;
+    const streetCrs = L.extend({}, L.CRS.Simple, {
+      transformation: new L.Transformation(
+        transformA, transformB, transformC, transformD,
+      ),
+    }) as L.CRS;
+
     const map = L.map(containerRef.current, {
-      crs: L.CRS.Simple,
+      crs: streetCrs,
       zoomSnap: 0.25,
       zoomDelta: 0.5,
       wheelPxPerZoomLevel: 90,
-      minZoom: -1,
-      maxZoom: nativeZoom + 0.5,
+      minZoom: 0,
+      maxZoom,
       zoomControl: true,
       attributionControl: true,
       dragging: true,
@@ -91,38 +101,52 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
       keyboard: false,
     });
 
-    // 像素坐标 → CRS.Simple 经纬度；bounds 覆盖整张游戏地图
-    const toLatLng = (x: number, y: number) =>
-      map.unproject(L.point(x, y), nativeZoom);
-    const mapBounds = L.latLngBounds(
-      toLatLng(0, height),
-      toLatLng(width, 0),
+    // bounds：用最高原生 zoom 的瓦片范围反算整张街图边界
+    const zr = ranges[maxNativeZoom];
+    const nw = streetCrs.pointToLatLng(
+      L.point(zr[0][0] * tileSize, zr[0][1] * tileSize),
+      maxNativeZoom,
     );
-    map.setMaxBounds(mapBounds.pad(0.12));
+    const se = streetCrs.pointToLatLng(
+      L.point((zr[1][0] + 1) * tileSize, (zr[1][1] + 1) * tileSize),
+      maxNativeZoom,
+    );
+    const mapBounds = L.latLngBounds(nw, se);
+    map.setMaxBounds(mapBounds.pad(0.15));
     map.options.maxBoundsViscosity = 0.85;
 
-    L.tileLayer("/map-tiles/{z}/{x}/{y}.webp", {
-      tileSize: 256,
+    // 限制瓦片请求到 tileSet ranges 内（与 gtadb 官方组件一致，避免地图外 404 请求）
+    const StreetTiles = (L.TileLayer as unknown as {
+      extend: (props: object) => new (url: string, opts: L.TileLayerOptions) => L.TileLayer;
+    }).extend({
+      _isValidTile(coords: { z: number; x: number; y: number }) {
+        const r = ranges[coords.z];
+        return (
+          !!r &&
+          coords.x >= r[0][0] && coords.x <= r[1][0] &&
+          coords.y >= r[0][1] && coords.y <= r[1][1]
+        );
+      },
+    });
+    new StreetTiles("/map-tiles-street/{z}/{y}/{x}.jpg", {
+      tileSize,
       minNativeZoom: 0,
-      maxNativeZoom: nativeZoom,
-      minZoom: -1,
-      maxZoom: nativeZoom + 0.5,
-      bounds: mapBounds,
+      maxNativeZoom,
+      maxZoom,
       noWrap: true,
-      keepBuffer: 3,
+      keepBuffer: 4,
       attribution:
-        '&copy; <a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Rockstar Games</a> Leonida map &middot; tiles via <a href="https://www.planetgta6.com/en/map/" target="_blank" rel="noopener noreferrer">Planet GTA6</a>',
+        '&copy; <a href="https://github.com/gtadb" target="_blank" rel="noopener noreferrer">GTA VI Mapping Community</a> via <a href="https://gtadb.org" target="_blank" rel="noopener noreferrer">gtadb.org</a> &middot; <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>',
     }).addTo(map);
 
     // 初始适配整张地图，宽屏稍微放大
     const fitZoom = map.getBoundsZoom(mapBounds, false, L.point(16, 16));
-    map.setMinZoom(fitZoom);
+    map.setMinZoom(Math.min(fitZoom, 2));
     const wide = containerRef.current.clientWidth > containerRef.current.clientHeight * 1.1;
-    map.setView(
-      toLatLng(1357, 1790),
-      Math.min(fitZoom + (wide ? 0.75 : 0.25), nativeZoom - 1),
-      { animate: false },
-    );
+    const initialCenter = markerToStreetLatLng(1357, 1790);
+    map.setView(initialCenter, Math.min(fitZoom + (wide ? 0.75 : 0.25), 5), {
+      animate: false,
+    });
 
     const markersLayer = L.layerGroup().addTo(map);
     layerRef.current = markersLayer;
@@ -172,9 +196,9 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
     const map = mapRef.current;
     const latlng =
       target.imageX !== undefined && target.imageY !== undefined
-        ? map.unproject(L.point(target.imageX, target.imageY), GAME_MAP.nativeZoom)
+        ? L.latLng(...markerToStreetLatLng(target.imageX, target.imageY))
         : L.latLng(target.coordinates.lat, target.coordinates.lng);
-    map.setView(latlng, GAME_MAP.nativeZoom - 0.5);
+    map.setView(latlng, STREET_MAP.maxNativeZoom - 1.5);
     const timer = setTimeout(
       () => markerRefs.current.get(focusId)?.openPopup(),
       300,
@@ -260,7 +284,7 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
       const map = mapRef.current!;
       const latlng =
         data.imageX !== undefined && data.imageY !== undefined
-          ? map.unproject(L.point(data.imageX, data.imageY), GAME_MAP.nativeZoom)
+          ? L.latLng(...markerToStreetLatLng(data.imageX, data.imageY))
           : L.latLng(data.coordinates.lat, data.coordinates.lng);
       const marker = L.marker(latlng, { icon }).bindPopup(popupHtml, {
         maxWidth: 280,

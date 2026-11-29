@@ -62,6 +62,68 @@ export const GAME_MAP = {
   nativeZoom: 4,
 } as const;
 
+// 街道级地图参数（gtadb.org / GTA VI Mapping Community，CC BY 4.0）
+// 两套坐标系的桥梁：imageX/imageY(Planet GTA6 2619x3655) -> gtadb world pixel。
+// 由 45 个同名地标线性拟合得到（R²≈0.99）。
+export const STREET_MAP = {
+  // 线性变换: worldX = SX_A * imageX + SX_B; worldY = SY_A * imageY + SY_B
+  sxA: 5.3186,
+  sxB: -10651,
+  syA: -5.4301,
+  syB: 10808.8,
+  // gtadb CRS.Simple 仿射变换参数（来自 leonida.gtadb.org/maps/maps.js）
+  // 仅用于初始化地图 CRS，绝不用于 marker 坐标换算（见 worldPixelToLatLng）
+  transformA: 0.03125, // 1/32
+  transformB: 512,
+  transformC: -0.03125,
+  transformD: 512,
+  tileSize: 256,
+  minNativeZoom: 0,
+  maxNativeZoom: 6,
+  maxZoom: 8,
+  // tileSet ranges [[x0,y0],[x1,y1]]，用于限制瓦片请求范围
+  ranges: {
+    0: [[0, 0], [2, 3]],
+    1: [[1, 1], [5, 6]],
+    2: [[2, 2], [10, 12]],
+    3: [[4, 4], [20, 25]],
+    4: [[8, 8], [41, 51]],
+    5: [[17, 17], [83, 103]],
+    6: [[34, 34], [167, 206]],
+  } as Record<number, [[number, number], [number, number]]>,
+} as const;
+
+/**
+ * Planet GTA6 像素坐标 (imageX,imageY) -> gtadb world pixel。
+ */
+export function imageToWorldPixel(imageX: number, imageY: number) {
+  return {
+    x: STREET_MAP.sxA * imageX + STREET_MAP.sxB,
+    y: STREET_MAP.syA * imageY + STREET_MAP.syB,
+  };
+}
+
+/**
+ * 拟合得到的 worldX/worldY 已经是 gtadb CRS.Simple 下的
+ * untransformed projected point（Projection.LonLat 下即 latlng）。
+ * Leaflet 内部会用 CRS transformation 再把 latlng 映射到瓦片像素，
+ * 因此这里绝不能再做一次 forward transform —— 否则整张地图的点会被
+ * 压缩到中心约 4x4 瓦片范围内（历史 bug：所有标注挤成一团）。
+ *
+ * STREET_MAP.transformA/B/C/D 只用于初始化地图 CRS，不用于点位换算。
+ */
+export function worldPixelToLatLng(worldX: number, worldY: number): [number, number] {
+  return [worldY, worldX]; // [lat, lng]
+}
+
+/**
+ * 一步到位：marker 的 imageX/imageY -> 街道地图 latlng。
+ */
+export function markerToStreetLatLng(imageX: number, imageY: number): [number, number] {
+  const wp = imageToWorldPixel(imageX, imageY);
+  return worldPixelToLatLng(wp.x, wp.y);
+}
+
 // 新分类的图标与双语标签
 export const CATEGORY_ICONS: Record<MarkerCategory, string> = {
   region: "🗺️",
