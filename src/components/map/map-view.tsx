@@ -70,11 +70,22 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
 
+    // 底图：Rockstar 官方 Leonida 地图海报（本地托管，零 API key 依赖）。
+    // 海报含白边，边界按 Planet GTA6 裁剪版（2619x3655）的相对坐标补偿，
+    // 让 163 个标记点与地图内容精确对齐。
+    const mapBounds: L.LatLngBoundsExpression = [
+      [25.3272, -81.7586],
+      [26.2728, -79.9914],
+    ];
+
     const map = L.map(containerRef.current, {
-      center: [25.79, -80.2],
+      center: [25.8, -80.87],
       zoom: 9,
-      minZoom: 6,
-      maxZoom: 16,
+      minZoom: 7,
+      maxZoom: 14,
+      zoomSnap: 0.25,
+      maxBounds: mapBounds,
+      maxBoundsViscosity: 1.0,
       zoomControl: true,
       attributionControl: true,
       dragging: true,
@@ -84,15 +95,13 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
       keyboard: false,
     });
 
-    L.tileLayer(
-      "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
-      {
-        attribution:
-          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-        subdomains: "abcd",
-        maxZoom: 19,
-      },
-    ).addTo(map);
+    L.imageOverlay("/images/leonida-map-official.jpg", mapBounds, {
+      attribution:
+        '&copy; <a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Rockstar Games</a> · Leonida Map Poster',
+      alt: "Rockstar Games official Leonida map",
+    }).addTo(map);
+
+    map.fitBounds(mapBounds, { padding: [16, 16] });
 
     const markersLayer = L.layerGroup().addTo(map);
     layerRef.current = markersLayer;
