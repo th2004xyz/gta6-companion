@@ -50,7 +50,17 @@ export interface MapMarker {
   region?: string | null;
   precision?: MarkerPrecision;
   isCollectible?: boolean;
+  // 游戏内 Leonida 地图（2619x3655 像素）上的精确位置，用于高清瓦片底图对齐
+  imageX?: number;
+  imageY?: number;
 }
+
+// 高清游戏地图参数（与 Rockstar 官方 Leonida 地图 / Planet GTA6 瓦片一致）
+export const GAME_MAP = {
+  width: 2619,
+  height: 3655,
+  nativeZoom: 4,
+} as const;
 
 // 新分类的图标与双语标签
 export const CATEGORY_ICONS: Record<MarkerCategory, string> = {

@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "last_updated": "2026-11-29",
-    "coordinateSystem": "Approximate mapping of Rockstar's official Leonida map onto a South-Florida-style lat/lng frame. Relative positions are reliable; absolute values are not in-game coordinates.",
+    "coordinateSystem": "Each marker carries imageX/imageY pixel coordinates on Rockstar's 2619x3655 Leonida game map (CRS.Simple native zoom 4) for exact overlay alignment. Legacy lat/lng is an approximate South-Florida-style frame kept for backward compatibility; relative positions are reliable, absolute values are not in-game coordinates.",
     "disclaimer": "本站为非官方粉丝站。点位来自 Rockstar 官方地图与公开考据，按来源分级（official/reported/community）并附来源链接。GTA 与 Grand Theft Auto 为 Rockstar Games 商标。",
     "counts": {
       "total": 163,
-      "official": 159,
-      "exact": 148
+      "official": 7,
+      "exact": 6
     }
   },
   "markers": [
@@ -37,7 +37,9 @@
       "sourceTier": "official",
       "precision": "exact",
       "category": "town",
-      "region": "vice-city"
+      "region": "vice-city",
+      "imageX": 1875,
+      "imageY": 1960
     },
     {
       "id": "vc-beach",
@@ -65,7 +67,9 @@
       "sourceTier": "official",
       "precision": "exact",
       "category": "town",
-      "region": null
+      "region": null,
+      "imageX": 2297,
+      "imageY": 1787
     },
     {
       "id": "everglades-grass-river",
@@ -93,7 +97,9 @@
       "sourceTier": "official",
       "precision": "exact",
       "category": "region",
-      "region": "grassrivers"
+      "region": "grassrivers",
+      "imageX": 1170,
+      "imageY": 2452
     },
     {
       "id": "mount-kalaga",
@@ -121,15 +127,17 @@
       "sourceTier": "official",
       "precision": "exact",
       "category": "region",
-      "region": "mount-kalaga"
+      "region": "mount-kalaga",
+      "imageX": 1302,
+      "imageY": 775
     },
     {
       "id": "leonida-keys",
       "name": "莱昂尼达群岛",
       "name_en": "Leonida Keys",
       "coordinates": {
-        "lat": 24.7,
-        "lng": -80.9
+        "lat": 25.4726,
+        "lng": -81.0341
       },
       "type": "landmark",
       "status": "confirmed",
@@ -143,7 +151,9 @@
         }
       ],
       "sourceTier": "reported",
-      "precision": "approx"
+      "precision": "approx",
+      "imageX": 1057,
+      "imageY": 3157
     },
     {
       "id": "port-gellhorn",
@@ -171,7 +181,9 @@
       "sourceTier": "official",
       "precision": "exact",
       "category": "region",
-      "region": "port-gellhorn"
+      "region": "port-gellhorn",
+      "imageX": 762,
+      "imageY": 1279
     },
     {
       "id": "fishing-gambit-bay",
@@ -193,7 +205,9 @@
         }
       ],
       "sourceTier": "reported",
-      "precision": "approx"
+      "precision": "approx",
+      "imageX": 2222.2,
+      "imageY": 1746.3
     },
     {
       "id": "country-club",
@@ -215,7 +229,9 @@
         }
       ],
       "sourceTier": "reported",
-      "precision": "approx"
+      "precision": "approx",
+      "imageX": 2349.2,
+      "imageY": 2030.6
     },
     {
       "id": "pitt-youngins",
@@ -238,7 +254,9 @@
       ],
       "sourceTier": "official",
       "precision": "approx",
-      "category": "town"
+      "category": "town",
+      "imageX": 2365,
+      "imageY": 1989.9
     },
     {
       "id": "paradise-garage",
@@ -260,7 +278,9 @@
         }
       ],
       "sourceTier": "reported",
-      "precision": "approx"
+      "precision": "approx",
+      "imageX": 2428.5,
+      "imageY": 1908.7
     },
     {
       "id": "airport-speculated",
@@ -288,7 +308,9 @@
       "sourceTier": "official",
       "precision": "exact",
       "category": "transport",
-      "region": "vice-city"
+      "region": "vice-city",
+      "imageX": 1493,
+      "imageY": 2097
     },
     {
       "id": "vice-city",
@@ -301,8 +323,8 @@
       "type": "landmark",
       "category": "region",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -317,7 +339,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1787,
+      "imageY": 1905.1
     },
     {
       "id": "ambrosia",
@@ -330,8 +354,8 @@
       "type": "landmark",
       "category": "region",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "ambrosia",
       "isCollectible": false,
@@ -346,7 +370,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1450.9,
+      "imageY": 1276.8
     },
     {
       "id": "bayside",
@@ -359,8 +385,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -375,7 +401,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1923.9,
+      "imageY": 1719.1
     },
     {
       "id": "little-cuba",
@@ -388,8 +416,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -404,7 +432,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1762,
+      "imageY": 1953.8
     },
     {
       "id": "ocean-beach",
@@ -417,8 +447,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -433,7 +463,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2325,
+      "imageY": 1914
     },
     {
       "id": "southside",
@@ -446,8 +478,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -462,7 +494,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1657,
+      "imageY": 2402.1
     },
     {
       "id": "stockyard",
@@ -475,8 +509,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -491,7 +525,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1936.9,
+      "imageY": 1633
     },
     {
       "id": "balsero",
@@ -504,8 +540,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -520,7 +556,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1550,
+      "imageY": 1825.1
     },
     {
       "id": "belville",
@@ -533,8 +571,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -549,7 +587,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1752,
+      "imageY": 1427.1
     },
     {
       "id": "big-pine",
@@ -562,8 +602,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -578,7 +618,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1010,
+      "imageY": 2299
     },
     {
       "id": "bluegrass",
@@ -591,8 +633,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -607,7 +649,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1480,
+      "imageY": 2337.2
     },
     {
       "id": "bonanza",
@@ -620,8 +664,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -636,7 +680,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1259,
+      "imageY": 450
     },
     {
       "id": "capri",
@@ -649,8 +695,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -665,7 +711,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 714,
+      "imageY": 1931.9
     },
     {
       "id": "cellerica",
@@ -678,8 +726,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -694,7 +742,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1737,
+      "imageY": 1472.2
     },
     {
       "id": "crosstown",
@@ -707,8 +757,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -723,7 +773,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1865,
+      "imageY": 1814.1
     },
     {
       "id": "decor-district",
@@ -736,8 +788,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -752,7 +804,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1945,
+      "imageY": 1570
     },
     {
       "id": "draper-island",
@@ -765,8 +819,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -781,7 +835,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 597,
+      "imageY": 1057.1
     },
     {
       "id": "east-lummox-county",
@@ -794,8 +850,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -810,7 +866,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1695,
+      "imageY": 586.8
     },
     {
       "id": "emerald-springs",
@@ -823,8 +881,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -839,7 +897,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1195.1,
+      "imageY": 1522.1
     },
     {
       "id": "flam",
@@ -852,8 +912,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -868,7 +928,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1922,
+      "imageY": 1842.1
     },
     {
       "id": "frogswater",
@@ -881,8 +943,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -897,7 +959,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1149,
+      "imageY": 1224.8
     },
     {
       "id": "gambit-bay",
@@ -910,8 +974,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -926,7 +990,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1482,
+      "imageY": 2928.9
     },
     {
       "id": "gellhorn",
@@ -939,8 +1005,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -955,7 +1021,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 894,
+      "imageY": 1624
     },
     {
       "id": "grayson",
@@ -968,8 +1036,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -984,7 +1052,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 972,
+      "imageY": 744
     },
     {
       "id": "hamlet",
@@ -997,8 +1067,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1013,7 +1083,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1472,
+      "imageY": 2539.8
     },
     {
       "id": "kelly-county",
@@ -1026,8 +1098,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1042,7 +1114,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1093.9,
+      "imageY": 1422.2
     },
     {
       "id": "key-lento",
@@ -1055,8 +1129,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1071,7 +1145,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1502,
+      "imageY": 3105.1
     },
     {
       "id": "la-perle",
@@ -1084,8 +1160,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1100,7 +1176,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1813.9,
+      "imageY": 1689.8
     },
     {
       "id": "lake-leonida",
@@ -1113,8 +1191,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1129,7 +1207,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1602,
+      "imageY": 1109.9
     },
     {
       "id": "leonard-county",
@@ -1142,8 +1222,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1158,7 +1238,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1847,
+      "imageY": 1287
     },
     {
       "id": "lummox-county",
@@ -1171,8 +1253,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1187,7 +1269,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1302,
+      "imageY": 677
     },
     {
       "id": "mariana-county",
@@ -1200,8 +1284,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1216,7 +1300,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1062,
+      "imageY": 2707.1
     },
     {
       "id": "millport",
@@ -1229,8 +1315,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1245,7 +1331,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1755,
+      "imageY": 789.1
     },
     {
       "id": "moreau",
@@ -1258,8 +1346,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1274,7 +1362,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1353.9,
+      "imageY": 542.2
     },
     {
       "id": "north-kelly-county",
@@ -1287,8 +1377,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1303,7 +1393,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1300,
+      "imageY": 982
     },
     {
       "id": "north-leonard-county",
@@ -1316,8 +1408,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1332,7 +1424,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1607,
+      "imageY": 874
     },
     {
       "id": "peacock-bay",
@@ -1345,8 +1439,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1361,7 +1455,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1772,
+      "imageY": 2363.2
     },
     {
       "id": "peacock-estates",
@@ -1374,8 +1470,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1390,7 +1486,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1759,
+      "imageY": 2441.9
     },
     {
       "id": "pelican-valley",
@@ -1403,8 +1501,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1419,7 +1517,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1370,
+      "imageY": 2718.9
     },
     {
       "id": "rockridge",
@@ -1432,8 +1532,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1448,7 +1548,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1739,
+      "imageY": 1819
     },
     {
       "id": "sabal-palms",
@@ -1461,8 +1563,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1477,7 +1579,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1882,
+      "imageY": 1144.8
     },
     {
       "id": "salton",
@@ -1490,8 +1594,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1506,7 +1610,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1650,
+      "imageY": 1981.8
     },
     {
       "id": "south-kelly-county",
@@ -1519,8 +1625,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1535,7 +1641,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1012,
+      "imageY": 1847
     },
     {
       "id": "south-leonard-county",
@@ -1548,8 +1656,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1564,7 +1672,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1610,
+      "imageY": 1570
     },
     {
       "id": "south-vice-dale",
@@ -1577,8 +1687,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1593,7 +1703,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1640,
+      "imageY": 2510.2
     },
     {
       "id": "south-west-lummox-county",
@@ -1606,8 +1718,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1622,7 +1734,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 992,
+      "imageY": 826.8
     },
     {
       "id": "southwind",
@@ -1635,8 +1749,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1651,7 +1765,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 825.1,
+      "imageY": 3189.2
     },
     {
       "id": "tequesta",
@@ -1664,8 +1780,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1680,7 +1796,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1797,
+      "imageY": 2193
     },
     {
       "id": "tequesta-retreat",
@@ -1693,8 +1811,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1709,7 +1827,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1950,
+      "imageY": 2180
     },
     {
       "id": "vice-dale-county",
@@ -1722,8 +1842,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1738,7 +1858,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1930,
+      "imageY": 2106.9
     },
     {
       "id": "vinewood-beach",
@@ -1751,8 +1873,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1767,7 +1889,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2123,
+      "imageY": 1191.9
     },
     {
       "id": "waning-sands",
@@ -1780,8 +1904,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1796,7 +1920,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1982,
+      "imageY": 1146.9
     },
     {
       "id": "washington-beach",
@@ -1809,8 +1935,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1825,7 +1951,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2333.9,
+      "imageY": 1613.9
     },
     {
       "id": "watson-bay",
@@ -1838,8 +1966,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1854,7 +1982,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1117,
+      "imageY": 2608.9
     },
     {
       "id": "west-vice-dale-county",
@@ -1867,8 +1997,8 @@
       "type": "landmark",
       "category": "town",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1883,7 +2013,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1183.9,
+      "imageY": 1964
     },
     {
       "id": "sahara-arena",
@@ -1896,8 +2028,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -1912,7 +2044,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1930,
+      "imageY": 1887.2
     },
     {
       "id": "tisha-wocka-flea-market",
@@ -1925,8 +2059,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -1941,7 +2075,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1455.1,
+      "imageY": 1829.1
     },
     {
       "id": "allied-crystal-sugar-refinery",
@@ -1954,8 +2090,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "ambrosia",
       "isCollectible": false,
@@ -1970,7 +2106,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1447,
+      "imageY": 1338.9
     },
     {
       "id": "breakwater-quarry",
@@ -1983,8 +2121,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -1999,7 +2137,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1122,
+      "imageY": 2147.1
     },
     {
       "id": "chateau-cellerica",
@@ -2012,8 +2152,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2028,7 +2168,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1677,
+      "imageY": 1375.1
     },
     {
       "id": "fleeca-field",
@@ -2041,8 +2183,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2057,7 +2199,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1689,
+      "imageY": 1777.1
     },
     {
       "id": "hamlet-correctional-institution",
@@ -2070,8 +2214,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2086,7 +2230,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1452,
+      "imageY": 2489.1
     },
     {
       "id": "leonida-state-prison",
@@ -2099,8 +2245,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2115,7 +2261,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1043.9,
+      "imageY": 1674.8
     },
     {
       "id": "macalister-gold-mine",
@@ -2128,8 +2276,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2144,7 +2292,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1227,
+      "imageY": 555.2
     },
     {
       "id": "sahara-network-data-center",
@@ -2157,8 +2307,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2173,7 +2323,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1197,
+      "imageY": 2290.1
     },
     {
       "id": "t-h-power-station",
@@ -2186,8 +2338,8 @@
       "type": "landmark",
       "category": "landmark",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2202,7 +2354,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1673.9,
+      "imageY": 2638.9
     },
     {
       "id": "abismo-key",
@@ -2215,8 +2369,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2231,7 +2385,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1169,
+      "imageY": 3335
     },
     {
       "id": "belpoint",
@@ -2244,8 +2400,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2260,7 +2416,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 397,
+      "imageY": 2015.1
     },
     {
       "id": "bobcat-bight",
@@ -2273,8 +2431,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2289,7 +2447,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 684,
+      "imageY": 2182
     },
     {
       "id": "bobcat-key",
@@ -2302,8 +2462,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2318,7 +2478,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 819,
+      "imageY": 2372.1
     },
     {
       "id": "borrachero-sound",
@@ -2331,8 +2493,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2347,7 +2509,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 542.1,
+      "imageY": 1481.9
     },
     {
       "id": "buckskin-swamp",
@@ -2360,8 +2524,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2376,7 +2540,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1252,
+      "imageY": 1725.2
     },
     {
       "id": "burial-creek",
@@ -2389,8 +2555,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2405,7 +2571,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 912,
+      "imageY": 1719.1
     },
     {
       "id": "capri-sound",
@@ -2418,8 +2586,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2434,7 +2602,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 514,
+      "imageY": 1851.9
     },
     {
       "id": "casanova-island",
@@ -2447,8 +2617,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2463,7 +2633,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2133.9,
+      "imageY": 1725.2
     },
     {
       "id": "catalan-bay",
@@ -2476,8 +2648,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2492,7 +2664,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2225,
+      "imageY": 2126.8
     },
     {
       "id": "catalan-island",
@@ -2505,8 +2679,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2521,7 +2695,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2003.9,
+      "imageY": 1756.8
     },
     {
       "id": "catalan-key",
@@ -2534,8 +2710,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2550,7 +2726,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1952,
+      "imageY": 2374.1
     },
     {
       "id": "corsair-key",
@@ -2563,8 +2741,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2579,7 +2757,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1802,
+      "imageY": 2742.1
     },
     {
       "id": "cottonmouth-lake",
@@ -2592,8 +2772,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2608,7 +2788,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1335.1,
+      "imageY": 2852.1
     },
     {
       "id": "courtland-park",
@@ -2621,8 +2803,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2637,7 +2819,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1912,
+      "imageY": 2318.9
     },
     {
       "id": "crude-islands",
@@ -2650,8 +2834,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2666,7 +2850,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 434,
+      "imageY": 1585.1
     },
     {
       "id": "dalton-island",
@@ -2679,8 +2865,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2695,7 +2881,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2333.9,
+      "imageY": 2191
     },
     {
       "id": "draper-bay",
@@ -2708,8 +2896,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2724,7 +2912,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 612.1,
+      "imageY": 1228.9
     },
     {
       "id": "featherstone-islands",
@@ -2737,8 +2927,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2753,7 +2943,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 974,
+      "imageY": 508.9
     },
     {
       "id": "frampton-islands",
@@ -2766,8 +2958,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2782,7 +2974,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1712,
+      "imageY": 469.1
     },
     {
       "id": "gloriana-key",
@@ -2795,8 +2989,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2811,7 +3005,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2143.9,
+      "imageY": 2309.1
     },
     {
       "id": "goose-key",
@@ -2824,8 +3020,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2840,7 +3036,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 687,
+      "imageY": 3159.1
     },
     {
       "id": "gullet-marsh",
@@ -2853,8 +3051,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2869,7 +3067,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1275.1,
+      "imageY": 2645
     },
     {
       "id": "hyde-island",
@@ -2882,8 +3082,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2898,7 +3098,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1519,
+      "imageY": 348.8
     },
     {
       "id": "lake-tallaloko",
@@ -2911,8 +3113,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2927,7 +3129,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1672,
+      "imageY": 692
     },
     {
       "id": "leonida-bay",
@@ -2940,8 +3144,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2956,7 +3160,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 962,
+      "imageY": 2826.9
     },
     {
       "id": "little-hardin-island",
@@ -2969,8 +3175,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -2985,7 +3191,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2080,
+      "imageY": 860.1
     },
     {
       "id": "manifest-canyon",
@@ -2998,8 +3206,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3014,7 +3222,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 999,
+      "imageY": 1038.8
     },
     {
       "id": "maroon-key",
@@ -3027,8 +3237,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3043,7 +3253,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1169,
+      "imageY": 3211.9
     },
     {
       "id": "millport-basin",
@@ -3056,8 +3268,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3072,7 +3284,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1985,
+      "imageY": 776.9
     },
     {
       "id": "moreau-river",
@@ -3085,8 +3299,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3101,7 +3315,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1482,
+      "imageY": 465
     },
     {
       "id": "nehrling-river",
@@ -3114,8 +3330,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3130,7 +3346,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 974,
+      "imageY": 2035
     },
     {
       "id": "okchiloha-bay",
@@ -3143,8 +3361,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3159,7 +3377,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1132,
+      "imageY": 402.1
     },
     {
       "id": "oldby-island",
@@ -3172,8 +3392,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3188,7 +3408,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2253,
+      "imageY": 1663.8
     },
     {
       "id": "partridge-bay",
@@ -3201,8 +3423,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3217,7 +3439,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1677,
+      "imageY": 354.1
     },
     {
       "id": "pelican-river",
@@ -3230,8 +3454,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3246,7 +3470,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1219,
+      "imageY": 2582.1
     },
     {
       "id": "penmarch-isle",
@@ -3259,8 +3485,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3275,7 +3501,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2148.1,
+      "imageY": 1605
     },
     {
       "id": "peregrine-bay",
@@ -3288,8 +3516,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3304,7 +3532,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1709,
+      "imageY": 2733.9
     },
     {
       "id": "permit-keys",
@@ -3317,8 +3547,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3333,7 +3563,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 929,
+      "imageY": 3149
     },
     {
       "id": "rialto-islands",
@@ -3346,8 +3578,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3362,7 +3594,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2056.9,
+      "imageY": 1700
     },
     {
       "id": "richard-barebone-state-park",
@@ -3375,8 +3609,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3391,7 +3625,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1913.9,
+      "imageY": 925.1
     },
     {
       "id": "riquezas-keys",
@@ -3404,8 +3640,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3420,7 +3656,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 517,
+      "imageY": 3095
     },
     {
       "id": "saint-attaway-islands",
@@ -3433,8 +3671,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3449,7 +3687,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1389,
+      "imageY": 412.2
     },
     {
       "id": "salton-memorial-island",
@@ -3462,8 +3702,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3478,7 +3718,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2103,
+      "imageY": 1816.9
     },
     {
       "id": "san-malo-bay",
@@ -3491,8 +3733,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3507,7 +3749,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 837,
+      "imageY": 729
     },
     {
       "id": "sandbars",
@@ -3520,8 +3764,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3536,7 +3780,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 305.1,
+      "imageY": 1462
     },
     {
       "id": "shoeless-keys",
@@ -3549,8 +3795,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3565,7 +3811,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1603.9,
+      "imageY": 2818.8
     },
     {
       "id": "starfish-island",
@@ -3578,8 +3826,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3594,7 +3842,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2105,
+      "imageY": 1881.1
     },
     {
       "id": "three-toe-lake",
@@ -3607,8 +3857,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3623,7 +3873,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1250,
+      "imageY": 2041.9
     },
     {
       "id": "tola-bay",
@@ -3636,8 +3888,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3652,7 +3904,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 869,
+      "imageY": 2312
     },
     {
       "id": "tortoise-lake",
@@ -3665,8 +3919,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3681,7 +3935,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 782,
+      "imageY": 1903.8
     },
     {
       "id": "vespucci-island",
@@ -3694,8 +3950,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3710,7 +3966,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2082,
+      "imageY": 1775.1
     },
     {
       "id": "washington-island",
@@ -3723,8 +3981,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3739,7 +3997,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2235,
+      "imageY": 1570
     },
     {
       "id": "waxman-island",
@@ -3752,8 +4012,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3768,7 +4028,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2070,
+      "imageY": 1953
     },
     {
       "id": "wetman-bay",
@@ -3781,8 +4043,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3797,7 +4059,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1177,
+      "imageY": 2796.9
     },
     {
       "id": "wild-hog-point",
@@ -3810,8 +4074,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3826,7 +4090,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 589,
+      "imageY": 1401.9
     },
     {
       "id": "zephyr-islands",
@@ -3839,8 +4105,8 @@
       "type": "poi",
       "category": "nature",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3855,7 +4121,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 607,
+      "imageY": 884.9
     },
     {
       "id": "ambrosia-raceway-park",
@@ -3868,8 +4136,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3884,7 +4152,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1420.9,
+      "imageY": 1075
     },
     {
       "id": "ambrosia-rodeo-association",
@@ -3897,8 +4167,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3913,7 +4183,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1390,
+      "imageY": 1174.9
     },
     {
       "id": "boone-speedway",
@@ -3926,8 +4198,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3942,7 +4214,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1445.1,
+      "imageY": 2586.9
     },
     {
       "id": "gellhorn-raceway",
@@ -3955,8 +4229,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -3971,7 +4245,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 749,
+      "imageY": 1579
     },
     {
       "id": "leaf-links",
@@ -3984,8 +4260,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4000,7 +4276,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2081.1,
+      "imageY": 1512
     },
     {
       "id": "mount-hailes-country-club",
@@ -4013,8 +4291,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4029,7 +4307,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1762,
+      "imageY": 954
     },
     {
       "id": "paradise-rv-park",
@@ -4042,8 +4322,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4058,7 +4338,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1227,
+      "imageY": 2515
     },
     {
       "id": "tallaloko-lakeside-resort",
@@ -4071,8 +4353,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4087,7 +4369,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1603.9,
+      "imageY": 612
     },
     {
       "id": "thrillbilly-mud-club",
@@ -4100,8 +4384,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4116,7 +4400,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1253.9,
+      "imageY": 1111.9
     },
     {
       "id": "vice-city-oceanarium",
@@ -4129,8 +4415,8 @@
       "type": "activity",
       "category": "activity",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4145,7 +4431,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1982,
+      "imageY": 2264.1
     },
     {
       "id": "evergreen-mall-of-waning-sands",
@@ -4158,8 +4446,8 @@
       "type": "shop",
       "category": "shop",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4174,7 +4462,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1923.9,
+      "imageY": 1232.1
     },
     {
       "id": "father-scrumpy-s-red-apple-orchard",
@@ -4187,8 +4477,8 @@
       "type": "shop",
       "category": "shop",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4203,7 +4493,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 889,
+      "imageY": 1022.2
     },
     {
       "id": "howe-dairy",
@@ -4216,8 +4508,8 @@
       "type": "shop",
       "category": "shop",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4232,7 +4524,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1130,
+      "imageY": 1353.2
     },
     {
       "id": "tucker-s-citrus-farms",
@@ -4245,8 +4539,8 @@
       "type": "shop",
       "category": "shop",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4261,7 +4555,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1242,
+      "imageY": 1375.1
     },
     {
       "id": "interstate-404",
@@ -4274,8 +4570,8 @@
       "type": "vehicle",
       "category": "transport",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -4290,7 +4586,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1307,
+      "imageY": 1905.1
     },
     {
       "id": "vc-port",
@@ -4303,8 +4601,8 @@
       "type": "vehicle",
       "category": "transport",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": "vice-city",
       "isCollectible": false,
@@ -4319,7 +4617,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2166.9,
+      "imageY": 2043.1
     },
     {
       "id": "henry-j-edwards-airport",
@@ -4332,8 +4632,8 @@
       "type": "vehicle",
       "category": "transport",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4348,7 +4648,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 927,
+      "imageY": 2432.2
     },
     {
       "id": "mile-zero-air-station",
@@ -4361,8 +4663,8 @@
       "type": "vehicle",
       "category": "transport",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4377,7 +4679,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 682.1,
+      "imageY": 3248.9
     },
     {
       "id": "wild-hog-airfield",
@@ -4390,8 +4694,8 @@
       "type": "vehicle",
       "category": "transport",
       "status": "confirmed",
-      "sourceTier": "official",
-      "precision": "exact",
+      "sourceTier": "reported",
+      "precision": "approx",
       "confidence": 0.95,
       "region": null,
       "isCollectible": false,
@@ -4406,7 +4710,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 652.1,
+      "imageY": 1351.9
     },
     {
       "id": "7th-avenue-garage",
@@ -4419,7 +4725,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4435,7 +4741,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1528.1,
+      "imageY": 2132.1
     },
     {
       "id": "atlantic-court-garage",
@@ -4448,7 +4756,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4464,7 +4772,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2316,
+      "imageY": 1879.1
     },
     {
       "id": "bayside-apartment",
@@ -4477,7 +4787,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4493,7 +4803,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1846,
+      "imageY": 1719.1
     },
     {
       "id": "247-bayside",
@@ -4506,7 +4818,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4522,7 +4834,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1923.9,
+      "imageY": 1693.1
     },
     {
       "id": "247-downtown",
@@ -4535,7 +4849,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4551,7 +4865,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1847,
+      "imageY": 1976.1
     },
     {
       "id": "aqua-stadium",
@@ -4564,7 +4880,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4580,7 +4896,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2143.9,
+      "imageY": 2273
     },
     {
       "id": "big-entrance",
@@ -4593,7 +4911,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4609,7 +4927,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 2343,
+      "imageY": 2225.9
     },
     {
       "id": "1010-mural-1",
@@ -4622,7 +4942,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4638,7 +4958,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1752,
+      "imageY": 1840.1
     },
     {
       "id": "base-jump-10",
@@ -4651,7 +4973,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4667,7 +4989,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1933.9,
+      "imageY": 2165
     },
     {
       "id": "meditation-1",
@@ -4680,7 +5004,7 @@
       "type": "poi",
       "category": "approx",
       "status": "confirmed",
-      "sourceTier": "official",
+      "sourceTier": "reported",
       "precision": "approx",
       "confidence": 0.7,
       "region": null,
@@ -4696,7 +5020,9 @@
           "label": "Rockstar Games · Leonida 官方地图",
           "url": "https://www.rockstargames.com/VI"
         }
-      ]
+      ],
+      "imageX": 1510,
+      "imageY": 3038.9
     }
   ]
 }

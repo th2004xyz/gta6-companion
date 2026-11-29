@@ -11,6 +11,7 @@ import {
   TYPE_ICONS,
   CATEGORY_ICONS,
   CATEGORY_LABELS,
+  GAME_MAP,
 } from "@/lib/map";
 
 interface MapViewProps {
@@ -70,22 +71,17 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
 
-    // 底图：Rockstar 官方 Leonida 地图海报（本地托管，零 API key 依赖）。
-    // 海报含白边，边界按 Planet GTA6 裁剪版（2619x3655）的相对坐标补偿，
-    // 让 163 个标记点与地图内容精确对齐。
-    const mapBounds: L.LatLngBoundsExpression = [
-      [25.3272, -81.7586],
-      [26.2728, -79.9914],
-    ];
-
+    // 底图：Rockstar 官方 Leonida 游戏地图高清瓦片（本地托管，零 API key 依赖）
+    // 采用 CRS.Simple 平面坐标系，原生 zoom 4 对应 2619x3655 的游戏内地图。
+    // 图源 Rockstar 官方媒体库，瓦片索引来自 Planet GTA6 互动地图。
+    const { width, height, nativeZoom } = GAME_MAP;
     const map = L.map(containerRef.current, {
-      center: [25.8, -80.87],
-      zoom: 9,
-      minZoom: 7,
-      maxZoom: 14,
+      crs: L.CRS.Simple,
       zoomSnap: 0.25,
-      maxBounds: mapBounds,
-      maxBoundsViscosity: 1.0,
+      zoomDelta: 0.5,
+      wheelPxPerZoomLevel: 90,
+      minZoom: -1,
+      maxZoom: nativeZoom + 0.5,
       zoomControl: true,
       attributionControl: true,
       dragging: true,
@@ -95,13 +91,38 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
       keyboard: false,
     });
 
-    L.imageOverlay("/images/leonida-map-official.jpg", mapBounds, {
+    // 像素坐标 → CRS.Simple 经纬度；bounds 覆盖整张游戏地图
+    const toLatLng = (x: number, y: number) =>
+      map.unproject(L.point(x, y), nativeZoom);
+    const mapBounds = L.latLngBounds(
+      toLatLng(0, height),
+      toLatLng(width, 0),
+    );
+    map.setMaxBounds(mapBounds.pad(0.12));
+    map.options.maxBoundsViscosity = 0.85;
+
+    L.tileLayer("/map-tiles/{z}/{x}/{y}.webp", {
+      tileSize: 256,
+      minNativeZoom: 0,
+      maxNativeZoom: nativeZoom,
+      minZoom: -1,
+      maxZoom: nativeZoom + 0.5,
+      bounds: mapBounds,
+      noWrap: true,
+      keepBuffer: 3,
       attribution:
-        '&copy; <a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Rockstar Games</a> · Leonida Map Poster',
-      alt: "Rockstar Games official Leonida map",
+        '&copy; <a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener noreferrer">Rockstar Games</a> Leonida map &middot; tiles via <a href="https://www.planetgta6.com/en/map/" target="_blank" rel="noopener noreferrer">Planet GTA6</a>',
     }).addTo(map);
 
-    map.fitBounds(mapBounds, { padding: [16, 16] });
+    // 初始适配整张地图，宽屏稍微放大
+    const fitZoom = map.getBoundsZoom(mapBounds, false, L.point(16, 16));
+    map.setMinZoom(fitZoom);
+    const wide = containerRef.current.clientWidth > containerRef.current.clientHeight * 1.1;
+    map.setView(
+      toLatLng(1357, 1790),
+      Math.min(fitZoom + (wide ? 0.75 : 0.25), nativeZoom - 1),
+      { animate: false },
+    );
 
     const markersLayer = L.layerGroup().addTo(map);
     layerRef.current = markersLayer;
@@ -148,7 +169,12 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
     if (!focusId) return;
     const target = markers.find((m) => m.id === focusId);
     if (!target) return;
-    mapRef.current.setView([target.coordinates.lat, target.coordinates.lng], 14);
+    const map = mapRef.current;
+    const latlng =
+      target.imageX !== undefined && target.imageY !== undefined
+        ? map.unproject(L.point(target.imageX, target.imageY), GAME_MAP.nativeZoom)
+        : L.latLng(target.coordinates.lat, target.coordinates.lng);
+    map.setView(latlng, GAME_MAP.nativeZoom - 0.5);
     const timer = setTimeout(
       () => markerRefs.current.get(focusId)?.openPopup(),
       300,
@@ -231,9 +257,14 @@ export default function MapView({ markers, locale, labels }: MapViewProps) {
         </div>
       `;
 
-      const marker = L.marker([data.coordinates.lat, data.coordinates.lng], {
-        icon,
-      }).bindPopup(popupHtml, { maxWidth: 280 });
+      const map = mapRef.current!;
+      const latlng =
+        data.imageX !== undefined && data.imageY !== undefined
+          ? map.unproject(L.point(data.imageX, data.imageY), GAME_MAP.nativeZoom)
+          : L.latLng(data.coordinates.lat, data.coordinates.lng);
+      const marker = L.marker(latlng, { icon }).bindPopup(popupHtml, {
+        maxWidth: 280,
+      });
 
       markerRefs.current.set(data.id, marker);
       layerRef.current!.addLayer(marker);

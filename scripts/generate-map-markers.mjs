@@ -21,6 +21,13 @@ function toLatLng(x, y) {
   return { lat: +lat.toFixed(4), lng: +lng.toFixed(4) };
 }
 
+// 反算：把旧经纬度换回游戏地图图片像素坐标（用于历史遗留标记）
+function toPixel(lat, lng) {
+  const x = ((lng - LNG_W) / (LNG_E - LNG_W)) * IMG_W;
+  const y = ((LAT_N - lat) / (LAT_N - LAT_S)) * IMG_H;
+  return { x: +x.toFixed(1), y: +y.toFixed(1) };
+}
+
 function slugify(name) {
   return name
     .toLowerCase()
@@ -153,8 +160,53 @@ const allNew = [...officialPoints, ...approxPoints];
 const byName = new Map(allNew.map((p) => [p.name, p]));
 const usedOfficialNames = new Set(Object.values(REPLACE_BY_OFFICIAL_NAME));
 
-// 读取既有 11 个点，校正重复项坐标
+// 读取既有数据，校正重复项坐标
 const existing = JSON.parse(fs.readFileSync(OUT, "utf8"));
+
+// 遗留点中 coordinate 为真实佛州经纬度、反算会越界的，用官方地图区域中心覆盖
+const LEGACY_PIXEL_OVERRIDE = {
+  "leonida-keys": { x: 1057, y: 3157 },
+};
+
+// 幂等保护：若数据已携带像素坐标，说明已生成过，去重后直接输出，避免重复追加
+if (existing.markers.some((m) => m.imageX !== undefined)) {
+  const seenId = new Set();
+  const deduped = existing.markers
+    .filter((m) => {
+      if (seenId.has(m.id)) return false;
+      seenId.add(m.id);
+      return true;
+    })
+    .map((m) => {
+      const ov = LEGACY_PIXEL_OVERRIDE[m.id];
+      if (ov && (m.imageX !== ov.x || m.imageY !== ov.y)) {
+        return {
+          ...m,
+          imageX: ov.x,
+          imageY: ov.y,
+          coordinates: toLatLng(ov.x, ov.y),
+        };
+      }
+      return m;
+    });
+  const out = {
+    ...existing,
+    meta: {
+      ...existing.meta,
+      version: "1.1.0",
+      counts: {
+        total: deduped.length,
+        official: deduped.filter((m) => m.sourceTier === "official").length,
+        exact: deduped.filter((m) => m.precision === "exact").length,
+      },
+    },
+    markers: deduped,
+  };
+  fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n", "utf8");
+  console.log(`数据已生成过，幂等输出 ${deduped.length} 个标记 → ${OUT}`);
+  process.exit(0);
+}
+
 const legacy = existing.markers.map((m) => {
   const officialName = REPLACE_BY_OFFICIAL_NAME[m.id];
   if (officialName && byName.has(officialName)) {
@@ -162,6 +214,8 @@ const legacy = existing.markers.map((m) => {
     return {
       ...m,
       coordinates: toLatLng(p.x, p.y),
+      imageX: p.x,
+      imageY: p.y,
       status: "confirmed",
       confidence: 0.95,
       sourceTier: "official",
@@ -171,10 +225,11 @@ const legacy = existing.markers.map((m) => {
       sources: OFFICIAL_SOURCES,
     };
   }
+  const pixel = toPixel(m.coordinates.lat, m.coordinates.lng);
   if (m.id === "pitt-youngins") {
-    return { ...m, sourceTier: "official", precision: "approx", category: "town" };
+    return { ...m, imageX: pixel.x, imageY: pixel.y, sourceTier: "official", precision: "approx", category: "town" };
   }
-  return { ...m, sourceTier: m.status === "confirmed" ? "reported" : "community", precision: "approx" };
+  return { ...m, imageX: pixel.x, imageY: pixel.y, sourceTier: m.status === "confirmed" ? "reported" : "community", precision: "approx" };
 });
 
 const seenIds = new Set(legacy.map((m) => m.id));
@@ -190,6 +245,8 @@ const generated = allNew
       name: p.name,
       name_en: p.name,
       coordinates: toLatLng(p.x, p.y),
+      imageX: p.x,
+      imageY: p.y,
       type: p.category === "approx" ? "poi" : TYPE_BY_CATEGORY[p.category],
       category: p.category,
       status: "confirmed",
@@ -208,10 +265,10 @@ const markers = [...legacy, ...generated];
 
 const output = {
   meta: {
-    version: "1.0.0",
+    version: "1.1.0",
     last_updated: "2026-11-29",
     coordinateSystem:
-      "Approximate mapping of Rockstar's official Leonida map onto a South-Florida-style lat/lng frame. Relative positions are reliable; absolute values are not in-game coordinates.",
+      "Each marker carries imageX/imageY pixel coordinates on Rockstar's 2619x3655 Leonida game map (CRS.Simple native zoom 4) for exact overlay alignment. Legacy lat/lng is an approximate South-Florida-style frame kept for backward compatibility; relative positions are reliable, absolute values are not in-game coordinates.",
     disclaimer:
       "本站为非官方粉丝站。点位来自 Rockstar 官方地图与公开考据，按来源分级（official/reported/community）并附来源链接。GTA 与 Grand Theft Auto 为 Rockstar Games 商标。",
     counts: {
