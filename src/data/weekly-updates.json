@@ -1,9 +1,84 @@
 {
   "weekLabel": {
-    "zh": "近期更新 · 12 月 8 日 – 12 月 22 日（奖项、补丁与安全）",
-    "en": "Latest · Dec 8 – Dec 22 (Awards, Patch & Security)"
+    "zh": "近期更新 · 12 月 8 日 – 12 月 29 日（奖项、访谈与舆论）",
+    "en": "Latest · Dec 8 – Dec 29 (Awards, Interviews & Discourse)"
   },
   "updates": [
+    {
+      "date": "2026-12-28",
+      "title": {
+        "zh": "Rockstar 联合工作室负责人谈最终安全屋设计：豪车停机坪俱全，却是一场「不完整的胜利」",
+        "en": "Rockstar Co-Studio Head on the Final Safehouse: Supercars and a Helipad, Yet an 'Incomplete Victory'"
+      },
+      "summary": {
+        "zh": "VGC 采访中 Rob Nelson 解释：顶层公寓配超跑车库与停机坪，但团队刻意在「玩家想要的」与「主角需要的」之间制造落差——Jason 与 Lucia 仍缺自由与儿子 Tommy。",
+        "en": "In a VGC interview, Rob Nelson explained the penthouse has a supercar garage and helipad, yet the team deliberately built a gap between what players want and what the protagonists need — Jason and Lucia still lack freedom and their son Tommy."
+      },
+      "link": {
+        "collection": "news",
+        "slug": "2026-12-28-rob-nelson-final-safehouse-interview"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "title": {
+        "zh": "美国急诊医师学会致信 Rockstar：要求删除涉及医院的暴力任务、将医院设为安全区",
+        "en": "Emergency Physicians' Group Asks Rockstar to Cut Hospital Violence Missions and Make Hospitals Safe Zones"
+      },
+      "summary": {
+        "zh": "ACEP（约 3.8 万会员）提出三项要求：删除医院暴力任务、医院设为安全区、公开承认医护职场暴力泛滥，并援引劳工统计局数据；Rockstar 尚未回应。",
+        "en": "ACEP (~38,000 members) made three demands — cut hospital-violence missions, make hospitals safe zones, and publicly acknowledge widespread workplace violence against medical staff, citing BLS data; Rockstar has not responded."
+      },
+      "link": {
+        "collection": "news",
+        "slug": "2026-12-28-acep-letter-hospital-violence"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "title": {
+        "zh": "EDGE 2026 年度游戏奖：GTA6 包揽五项工艺奖，Rockstar 当选年度工作室",
+        "en": "EDGE 2026 Awards: GTA 6 Takes All Five Craft Prizes, Rockstar Named Studio of the Year"
+      },
+      "summary": {
+        "zh": "最佳视觉、音效、配乐、叙事、表演五项全归 GTA6，Manni L. Perez（Lucia）继 TGA 后再夺表演奖；这是 12 月继 TGA 8 奖、PS Blog 9 白金后第三套横扫。",
+        "en": "Best Visual Design, Sound Design, Score, Narrative and Performance all went to GTA 6, with Manni L. Perez (Lucia) winning again after TGA — the third December sweep after eight TGA wins and nine PS Blog platinums."
+      },
+      "link": {
+        "collection": "news",
+        "slug": "2026-12-25-edge-awards-2026-five-craft-wins"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": {
+        "zh": "非官方 PC 移植项目 VODKA 宣布关停：开发者不再开发、维护或分发",
+        "en": "Unofficial PC Port Project VODKA Shuts Down: Developer Stops Development, Maintenance and Distribution"
+      },
+      "summary": {
+        "zh": "12/24 SKUZA 宣布 VODKA 停止运营，官网与镜像下线；背景是 12/22 Take-Two 依 DMCA 下架 2441 个关联仓库，累计下架超 1.94 万个。官方 PC 版仍未公布。",
+        "en": "On Dec 24 SKUZA announced VODKA's shutdown with its site and mirrors offline, following Take-Two's Dec 22 DMCA takedown of 2,441 linked repositories and 19,400+ cumulative takedowns. No official PC version exists."
+      },
+      "link": {
+        "collection": "news",
+        "slug": "2026-12-24-vodka-unofficial-pc-port-shut-down"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "title": {
+        "zh": "Take-Two 注册「SixM」商标：被解读为 GTA6 Online 官方模组平台前兆，官方未确认",
+        "en": "Take-Two Files 'SixM' Trademark: Read as a Possible Official GTA 6 Online Mod Platform, Unconfirmed"
+      },
+      "summary": {
+        "zh": "Take-Two 于 12/21（英国）、12/23（美国）申请 SixM 商标，涵盖模组制作、多人运行与服务器托管；因 Rockstar 拥有 FiveM 团队而被猜测与 GTA6 Online 有关，官方未评论。",
+        "en": "Take-Two filed the SixM trademark on Dec 21 (UK) and Dec 23 (US), covering mod creation, multiplayer software and server hosting; Rockstar's ownership of the FiveM team fuels speculation about GTA 6 Online, with no official comment."
+      },
+      "link": {
+        "collection": "news",
+        "slug": "2026-12-23-gta-6-sixm-trademark-take-two"
+      }
+    },
     {
       "date": "2026-12-22",
       "title": {
