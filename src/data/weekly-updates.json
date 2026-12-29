@@ -1,127 +1,142 @@
 {
   "weekLabel": {
-    "zh": "近期更新 · 11 月 11 日 – 11 月 17 日（发售周）",
-    "en": "Latest · Nov 11 – Nov 17 (Launch Week)"
+    "zh": "近期更新 · 12 月 8 日 – 12 月 22 日（奖项、补丁与安全）",
+    "en": "Latest · Dec 8 – Dec 22 (Awards, Patch & Security)"
   },
   "updates": [
     {
-      "date": "2026-11-17",
+      "date": "2026-12-22",
       "title": {
-        "zh": "评测解禁倒计时：传 11/18 20:00（北京时间）出分，内部人士称「低于 9 分都值得怀疑」",
-        "en": "Review Embargo Countdown: Scores Reportedly Land Nov 18 at 20:00 Beijing Time, Insider Says \"Anything Below 9 Is Suspect\""
+        "zh": "网传追加 5 个剧情章节、Niko Bellic 回归：Rockstar 未证实，属未官宣传闻",
+        "en": "Rumoured Five Story Chapters and Niko Bellic Return: Unconfirmed by Rockstar"
       },
       "summary": {
-        "zh": "Insider Gaming 与 NateTheHate 相互印证 11/18 解禁，时间与 R 星前两作「发售前一天」惯例吻合；另有内部评测人士给出高分预期。Rockstar 从未官宣，一切属第三方爆料。",
-        "en": "Insider Gaming and NateTheHate corroborate a Nov 18 embargo, matching Rockstar's day-before-launch pattern; an internal reviewer offers a high-score expectation. Rockstar has never officially announced it — all third-party leaks."
+        "zh": "外媒 CNET、PCQuest 汇总称更新将追加 5 章（总数达 10 章），围绕 CAL 获得的神秘硬盘展开，并可能让《GTA 4》主角 Niko 回归。Rockstar 尚未公布任何计划，本站标注为「推测」。",
+        "en": "CNET and PCQuest round-ups claim five new chapters (ten total) centred on a mysterious drive obtained by CAL, possibly bringing GTA IV's Niko Bellic back. Rockstar has announced no such plan; labelled speculative."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-11-17-gta-6-review-embargo-november-18"
+        "slug": "2026-12-22-gta-6-story-expansion-five-chapters-rumor"
       }
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-18",
       "title": {
-        "zh": "Metacritic 上那个 6.5 分是 5 个人打出来的：发售前两天遭「提前评分轰炸」",
-        "en": "That 6.5 on Metacritic Is Five Ratings: Pre-Release Review-Bombing Two Days Out"
+        "zh": "横扫 PlayStation Blog 年度评选：GTA6 拿下 9 项白金，Rockstar 当选年度工作室",
+        "en": "GTA 6 Sweeps PlayStation Blog 2026 With Nine Platinum Trophies, Rockstar Named Studio of the Year"
       },
       "summary": {
-        "zh": "游戏尚未解锁、媒体分 11/18 才出，用户分却已有 6.5——但分母只有 5 个、仅 2 个正面。这个数字毫无统计意义，真正的口碑要等解禁后。",
-        "en": "The game has not unlocked and critic scores arrive Nov 18, yet the user score already reads 6.5 — from just five ratings, two positive. Statistically meaningless; real reception comes after the embargo."
+        "zh": "读者票选结果 12/18 公布，GTA6 包揽最佳 PS5 游戏、最佳故事、最佳新角色（Lucia 白金、Jason 金奖）等 9 项白金，继 TGA 8 奖后再度统治颁奖季。",
+        "en": "Reader-voted results on Dec 18 gave GTA 6 nine platinums including Best PS5 Game, Best Story and Best New Character (Lucia platinum, Jason gold), following its eight TGA wins."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-11-17-gta-6-metacritic-review-bombing-debunk"
+        "slug": "2026-12-18-gta-6-playstation-blog-9-awards"
       }
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-17",
       "title": {
-        "zh": "发售前 72 小时最终检查清单：预载、空间、解锁时间与新海报，一样别漏",
-        "en": "Final 72-Hour Checklist: Preload, Storage, Unlock Times and the New Poster — Nothing to Miss"
+        "zh": "Circana 官方确认：GTA6 创美国史上最大游戏首发，11 月支出 71.4 亿美元创新高",
+        "en": "Circana Confirms: Biggest US Game Launch in History, November Spending Hits $7.14 Billion"
       },
       "summary": {
-        "zh": "按时间顺序汇总发售周所有实操要点：确认预载、预留补丁空间、记牢解锁时刻、11/18 评测、11/19 免费海报与地图、11/20 奖励截止。",
-        "en": "A chronological rundown of every launch-week practical: confirm preload, leave patch room, know your unlock time, Nov 18 reviews, Nov 19 free poster and map, Nov 20 bonus deadline."
+        "zh": "Circana 11 月报告确认 GTA6 为美国史上按销售额计最大首发，并登顶 PS5 / Xbox 生命周期累计销售额榜；Alinea 约 6000 万份销量属第三方估算，本站标注推测。",
+        "en": "Circana's November report confirms the biggest US launch by dollar sales and No. 1 life-to-date on both PS5 and Xbox; Alinea's ~60 million figure is a third-party estimate, labelled speculative."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-11-16-gta-6-launch-week-final-checklist"
+        "slug": "2026-12-17-gta-6-circana-us-launch-record"
       }
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-14",
       "title": {
-        "zh": "官方敲定技术规格：主机版锁定 30 帧，PS5 Pro 获 PSSR 与光追，Xbox 支持云游戏",
-        "en": "Official Specs: 30fps on Consoles, PSSR and Ray Tracing on PS5 Pro, Cloud Streaming on Xbox"
+        "zh": "解锁成就被误封：Xbox 审核 AI 误判第二章成就，微软已修复并撤销封禁",
+        "en": "Banned for an Achievement: Xbox AI Moderation Misflagged a Chapter 2 Achievement, Microsoft Reversed the Bans"
       },
       "summary": {
-        "zh": "Rockstar 确认 PS5/Xbox 目标 30 帧、无 60 帧模式；PS5 Pro 独享 PSSR 与光追阴影；DualSense 触觉与 3D 音效完整支持；Xbox One 可云游戏。PC 仍无日期。",
-        "en": "Rockstar confirms a 30fps console target with no 60fps mode; PSSR and ray-traced shadows exclusive to PS5 Pro; full DualSense haptics and 3D audio; Xbox One cloud streaming. Still no PC date."
+        "zh": "含粗俗词的成就「Tits Ass Drug Money」默认自动分享到动态，遭批量举报触发两天停用；微软 12/14 承认误判并发布修复，玩家可在设置中关闭自动分享成就。",
+        "en": "A profanity-named Chapter 2 achievement auto-shared to public feeds was mass-reported, triggering two-day suspensions. Microsoft admitted the misflag on Dec 14 and shipped a fix; disable auto-share in Settings."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-11-13-gta-6-30fps-ps5-pro-xbox-cloud-official"
+        "slug": "2026-12-14-gta-6-xbox-achievement-ban-fixed"
       }
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-13",
       "title": {
-        "zh": "官方确认：GTA6 盒装兑换码版全球到店，但盒子里没有光盘",
-        "en": "Official: GTA 6 Code-in-Box Editions Are Now in Stores Worldwide — With No Disc Inside"
+        "zh": "安全警示：假「GTA6 PC 移植版 / 模拟器」木马窃取账号，切勿下载",
+        "en": "Security Warning: Fake GTA 6 'PC Port / Emulator' Malware Steals Credentials — Do Not Download"
       },
       "summary": {
-        "zh": "Rockstar 11/12 确认盒装版全球上架。盒内只有下载码、无光盘，仍需下载 212GB；11/20 前购买仍获 Vintage Vice City Pack 预购奖励。",
-        "en": "Rockstar confirmed Nov 12 that boxed editions are in stores worldwide. The box holds a code, not a disc, and still needs the 212GB download; buying before Nov 20 keeps the Vintage Vice City Pack bonus."
+        "zh": "Huntress 拆解三起借 GTA6 为饵的恶意软件，窃取浏览器密码、Cookie 与 Steam/Roblox 令牌；Rockstar 未发布 PC 版，Take-Two 已要求下架约 7860 个非官方移植仓库。",
+        "en": "Huntress dissected three malware campaigns using GTA 6 as bait, stealing browser passwords, cookies and Steam/Roblox tokens. No PC version exists; Take-Two sought ~7,860 repository takedowns."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-11-12-gta-6-code-in-box-now-in-stores"
+        "slug": "2026-12-13-gta-6-fake-pc-port-malware"
       }
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-11",
       "title": {
-        "zh": "官方确认：GTA6 预载 11 月 10 日开放、最多 212GB——此前的 11/12 与 210GB 口径作废",
-        "en": "Official: GTA 6 Preload Starts November 10 at Up to 212GB — the Earlier November 12 and 210GB Figures Are Superseded"
+        "zh": "Justice 操刀：GTA6 原创配乐 51 首发行，空降 Billboard 舞曲榜首",
+        "en": "Justice's 51-Track GTA 6 Original Score Is Out, Debuts No. 1 on Billboard Top Dance Albums"
       },
       "summary": {
-        "zh": "Rockstar 公告：PS5 按各地零点、Xbox 按 GMT 零点于 11/10 开放数字预载，最多 212GB；盒装码版 11/12 起提货，11/19 各时区零点解锁。",
-        "en": "Rockstar's announcement: digital preload opened Nov 10 at local midnight on PS5 and 00:00 GMT on Xbox, up to 212GB. Code-in-box pickup from Nov 12 and local-midnight unlock on Nov 19."
+        "zh": "51 首、3 小时 20 分，客串 The Weeknd、Djo、Michael McDonald 等；空降 Top Dance Albums 与独立唱片店榜首，Billboard 200 第 17 位。《The Album》已连续两周登顶 Billboard 200。",
+        "en": "51 tracks, 3h 20m, with The Weeknd, Djo, Michael McDonald and more; No. 1 Top Dance Albums and No. 17 Billboard 200. Companion The Album spent two weeks at No. 1 on the Billboard 200."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-11-10-gta-6-preload-official-november-10-212gb"
+        "slug": "2026-12-11-gta-6-original-score-by-justice"
       }
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-10",
       "title": {
-        "zh": "Take-Two 财报：GTA6 开发已完成、预购「远超预期」，Q3 净预订预计接近翻倍",
-        "en": "Take-Two Q2 Results: GTA 6 Development Is Complete, Pre-Orders \"Far Above\" Forecast, Q3 Net Bookings Set to Nearly Double"
+        "zh": "TGA 2026 大赢家：GTA6 拿下年度游戏等 8 项大奖，Rockstar 首度封王",
+        "en": "TGA 2026 Sweep: GTA 6 Wins Game of the Year Among Eight Awards, Rockstar's First Ever"
       },
       "summary": {
-        "zh": "Zelnick 确认 Rockstar 已完成开发、营销完全就绪，并对 IGN 明说「不会再延期」。仍未公布官方预购数字与 PC 版日期。",
-        "en": "Zelnick says Rockstar has finished development with marketing fully ready, and told IGN the game will not be delayed again. Still no official pre-order figure or PC date."
+        "zh": "8 项评审提名拿下 7 项（年度游戏、最佳指导、最佳叙事、最佳表演等）加玩家之声共 8 奖，仅最佳艺术指导惜败；这是 Rockstar 首次夺得 TGA 年度游戏。",
+        "en": "Seven of eight critic nominations plus Players' Voice for eight wins, losing only Best Art Direction — Rockstar's first-ever TGA Game of the Year."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-11-09-take-two-q2-earnings-gta-6-development-complete"
+        "slug": "2026-12-10-gta-6-tga-2026-eight-awards"
       }
     },
     {
-      "date": "2026-10-28",
+      "date": "2026-12-09",
       "title": {
-        "zh": "GTA6 发售倒计时日历：从 11/3 官方预载公告到 11/19 解锁，节点全记录（持续更新）",
-        "en": "GTA 6 Launch Countdown Calendar: Every Milestone From the November 3 Preload Announcement to the November 19 Unlock (Live)"
+        "zh": "GTA6 Online 最快 2027 年夏？Kotaku 称仍在开发，12 月 GTA Online 无大型 DLC",
+        "en": "GTA 6 Online Summertime 2027 at Earliest? Kotaku Reports It's Still in Development; No Major December DLC"
       },
       "summary": {
-        "zh": "按时间顺序记录全部节点并标注状态：11/3 预载公告、11/10 数字预载、11/12 盒装码提货、11/18 评测解禁、11/19 解锁、11/20 特典截止。",
-        "en": "Every milestone in order with its status: Nov 3 preload announcement, Nov 10 digital preload, Nov 12 code-in-box pickup, Nov 18 reviews, Nov 19 unlock, Nov 20 bonus deadline."
+        "zh": "Kotaku 称多人模式最早 2027 年夏、可能以 beta 推出，Rockstar 未官宣日期；老版 GTA Online 12/3 假日日程至 2027/1/6 只有奖励与降雪活动，无扩展包（非「取消」）。",
+        "en": "Kotaku reports multiplayer unlikely before summer 2027, possibly as a beta, with no official date; legacy GTA Online's Dec 3 holiday schedule through Jan 6 has bonuses and snow but no expansion (not a cancellation)."
       },
       "link": {
         "collection": "news",
-        "slug": "2026-10-28-gta-6-final-countdown-calendar"
+        "slug": "2026-12-09-gta-6-online-summer-2027-no-december-dlc"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "title": {
+        "zh": "12 月 8 日首个大型补丁：修复主线卡关、自动存档与背包复制漏洞",
+        "en": "December 8 Patch: GTA 6 Fixes Story Soft-Locks, Autosave and Stash-Bag Duplication Glitch"
+      },
+      "summary": {
+        "zh": "Rockstar Support 确认修复 Fully Catered / Power Play / Cartel Heist 卡关及自动存档、隐形角色、通缉等级问题；流传三周的背包复制刷钱漏洞被静默修复，次日又出现梯子等新方法。",
+        "en": "Rockstar Support confirmed fixes for Fully Catered, Power Play and Cartel Heist soft-locks plus autosave, invisible character and wanted-level bugs; the three-week bag duplication glitch was quietly patched."
+      },
+      "link": {
+        "collection": "news",
+        "slug": "2026-12-08-gta-6-patch-1-003-001"
       }
     }
   ]
